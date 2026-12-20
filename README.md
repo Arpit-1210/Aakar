@@ -74,7 +74,7 @@ Without Supabase the visitor app is fully usable and `/admin` opens in read-only
 
 All database objects are prefixed `expo_` (tables, functions, the `expo-logos` bucket), so the app can share a Supabase project with other apps without touching their tables.
 
-1. **SQL Editor** → run `supabase/migrations/0001_schema.sql`, then `supabase/migrations/0002_rls.sql`.
+1. **SQL Editor** → run the files in `supabase/migrations/` in order (0001, 0002, 0003).
 2. **Authentication → Users → Add user**: create your organiser login (email + password, tick *Auto confirm*).
 3. Make yourself the owner (SQL Editor):
    ```sql
