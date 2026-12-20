@@ -11,10 +11,10 @@ export const DATA_TAG = "expo-data";
 async function loadFromSupabase(): Promise<ExpoData> {
   const sb = createSupabasePublic();
   const [st, ex, es, se] = await Promise.all([
-    sb.from("stalls").select("*").range(0, 9999),
-    sb.from("exhibitors").select("*").range(0, 9999),
-    sb.from("exhibitor_sectors").select("*").range(0, 19999),
-    sb.from("sectors").select("*").order("sort"),
+    sb.from("expo_stalls").select("*").range(0, 9999),
+    sb.from("expo_exhibitors").select("*").range(0, 9999),
+    sb.from("expo_exhibitor_sectors").select("*").range(0, 19999),
+    sb.from("expo_sectors").select("*").order("sort"),
   ]);
   const err = st.error || ex.error || es.error || se.error;
   if (err) throw new Error(err.message);

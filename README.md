@@ -72,29 +72,29 @@ Without Supabase the visitor app is fully usable and `/admin` opens in read-only
 
 ## Connect Supabase (exhibitor data, admin, analytics)
 
-1. Create a project at [supabase.com](https://supabase.com) (free tier is enough).
-2. **SQL Editor** → run, in order:
-   `supabase/migrations/0001_schema.sql`, `supabase/migrations/0002_rls.sql`, `supabase/seed.sql`.
-3. **Authentication → Users → Add user**: create your organiser login (email + password).
-4. Make yourself the owner (SQL Editor):
+All database objects are prefixed `expo_` (tables, functions, the `expo-logos` bucket), so the app can share a Supabase project with other apps without touching their tables.
+
+1. **SQL Editor** → run `supabase/migrations/0001_schema.sql`, then `supabase/migrations/0002_rls.sql`.
+2. **Authentication → Users → Add user**: create your organiser login (email + password, tick *Auto confirm*).
+3. Make yourself the owner (SQL Editor):
    ```sql
-   insert into admin_users (user_id, role)
+   insert into expo_admin_users (user_id, role)
    select id, 'owner' from auth.users where email = 'you@example.com';
    ```
    Add staff the same way with `'staff'`.
-5. **Project Settings → API**: copy the URL, the `anon` key and the `service_role` key into `.env.local`:
-   ```
-   NEXT_PUBLIC_SITE_URL=http://localhost:3000
-   NEXT_PUBLIC_SUPABASE_URL=https://xxxx.supabase.co
-   NEXT_PUBLIC_SUPABASE_ANON_KEY=...
-   SUPABASE_SERVICE_ROLE_KEY=...
-   ```
-6. Restart `npm run dev`. Sign in at `/admin/login`.
+4. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` (Project Settings → API). `SUPABASE_SERVICE_ROLE_KEY` is optional.
+5. Sign in at `/admin/login` and press **Load floor plan** on the Overview page. It copies all stalls, exhibitors, sectors and amenities into Supabase. (Alternatively run `supabase/seed.sql`.) Until then visitors see the bundled copy.
 
-## Deploy on Vercel
+### Live setup
+
+- Hosting: Render web service `aakar-expo-navigator` (Singapore), auto-deploys from `main` → https://aakar-expo-navigator.onrender.com
+- Database: Supabase project **demo** (`wckicegoxzocsjrlaxgf`), `expo_*` tables only.
+- Render's free plan sleeps after 15 minutes idle; the first visit then takes ~30–50 s. Use a paid instance during the show.
+
+## Deploy elsewhere (Vercel)
 
 1. vercel.com → **Add New → Project** → import `Arpit-1210/Aakar`. The framework is detected as Next.js.
-2. Add the four environment variables above. Set `NEXT_PUBLIC_SITE_URL` to the production URL (for example `https://aakar.vercel.app`). The QR codes use it.
+2. Add the environment variables above. Set `NEXT_PUBLIC_SITE_URL` to the production URL (for example `https://aakar.vercel.app`). The QR codes use it.
 3. Deploy. Public data refreshes within 60 seconds of an admin edit.
 
 ## Organiser workflow

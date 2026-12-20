@@ -15,7 +15,7 @@ export async function getAdmin(): Promise<AdminCtx | null> {
     data: { user },
   } = await sb.auth.getUser();
   if (!user) return null;
-  const { data } = await sb.from("admin_users").select("role").eq("user_id", user.id).maybeSingle();
+  const { data } = await sb.from("expo_admin_users").select("role").eq("user_id", user.id).maybeSingle();
   if (!data) return { mode: "denied", email: user.email ?? "" };
   return { mode: "live", email: user.email ?? "", role: data.role, userId: user.id };
 }

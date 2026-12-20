@@ -22,7 +22,7 @@ export async function POST(req: Request) {
     meta: typeof body.meta === "object" && body.meta ? body.meta : {},
   };
   const sb = createSupabaseService() ?? createSupabasePublic();
-  const { error } = await sb.from("events").insert(row);
+  const { error } = await sb.from("expo_events").insert(row);
   if (error) console.error("[events]", error.message);
   return new NextResponse(null, { status: 204 });
 }

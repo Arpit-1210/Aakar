@@ -3,6 +3,8 @@ import { getExpoData } from "@/lib/data";
 import { indexData } from "@/lib/expo";
 import { supabaseConfigured } from "@/lib/supabase/config";
 import { createSupabaseServer } from "@/lib/supabase/server";
+import { getAdmin } from "@/lib/admin";
+import { SyncButton } from "@/components/admin/SyncButton";
 
 interface Ev {
   type: string;
@@ -46,10 +48,15 @@ export default async function AdminHome() {
   const unsectored = data.exhibitors.filter((e) => !e.sectors.length || e.sectors.includes("general")).length;
 
   let events: Ev[] = [];
+  let dbStalls = -1;
+  const admin = await getAdmin();
   if (supabaseConfigured) {
+    const sbc = await createSupabaseServer();
+    const { count: c } = await sbc.from("expo_stalls").select("id", { count: "exact", head: true });
+    dbStalls = c ?? 0;
     const sb = await createSupabaseServer();
     const since = new Date(Date.now() - 30 * 86400_000).toISOString();
-    const { data: ev } = await sb.from("events").select("type,stall_id,sector,query,created_at").gte("created_at", since).order("created_at", { ascending: false }).limit(10000);
+    const { data: ev } = await sb.from("expo_events").select("type,stall_id,sector,query,created_at").gte("created_at", since).order("created_at", { ascending: false }).limit(10000);
     events = (ev ?? []) as Ev[];
   }
   const count = (t: string) => events.filter((e) => e.type === t).length;
@@ -70,6 +77,11 @@ export default async function AdminHome() {
       <div className="eyebrow">Overview</div>
       <h1 className="display mt-1 text-4xl">AAKAR 2027</h1>
       <p className="mt-1 text-sm text-mute">Data source: {data.source === "supabase" ? "Supabase (live)" : "bundled floor-plan seed"}</p>
+      {admin?.mode === "live" && admin.role === "owner" && (
+        <div className="mt-4">
+          <SyncButton empty={dbStalls === 0} />
+        </div>
+      )}
 
       <div className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
         {[
