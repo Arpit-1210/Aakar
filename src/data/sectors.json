@@ -1,0 +1,57 @@
+[
+ {
+  "slug": "tents-structures",
+  "name": "Tents & Structures",
+  "color": "#7c3aed"
+ },
+ {
+  "slug": "fabrics-textiles",
+  "name": "Fabrics & Textiles",
+  "color": "#db2777"
+ },
+ {
+  "slug": "carpets-flooring",
+  "name": "Carpets & Flooring",
+  "color": "#b45309"
+ },
+ {
+  "slug": "flowers-decor",
+  "name": "Flowers & D\u00e9cor",
+  "color": "#16a34a"
+ },
+ {
+  "slug": "lighting-sfx",
+  "name": "Lighting & SFX",
+  "color": "#f59e0b"
+ },
+ {
+  "slug": "furniture",
+  "name": "Furniture",
+  "color": "#0ea5e9"
+ },
+ {
+  "slug": "cooling",
+  "name": "Coolers & Fans",
+  "color": "#06b6d4"
+ },
+ {
+  "slug": "catering-crockery",
+  "name": "Catering & Crockery",
+  "color": "#ef4444"
+ },
+ {
+  "slug": "handicrafts-art",
+  "name": "Handicrafts & Art",
+  "color": "#a16207"
+ },
+ {
+  "slug": "events-services",
+  "name": "Events & Services",
+  "color": "#64748b"
+ },
+ {
+  "slug": "general",
+  "name": "General / To be confirmed",
+  "color": "#94a3b8"
+ }
+]

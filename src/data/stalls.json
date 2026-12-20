@@ -1,0 +1,9446 @@
+[
+ {
+  "id": "901",
+  "numbers": [
+   "901"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 220.84,
+  "w": 11.96,
+  "h": 29.95,
+  "size": "30x12",
+  "area": 358,
+  "exhibitor": "Golden (logo)",
+  "sector": "general",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "902",
+  "numbers": [
+   "902"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 220.84,
+  "w": 13.93,
+  "h": 29.95,
+  "size": "30x14",
+  "area": 417,
+  "exhibitor": "Sundaram Dharmesh Textiles",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "903",
+  "numbers": [
+   "903"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 220.84,
+  "w": 13.93,
+  "h": 29.95,
+  "size": "30x14",
+  "area": 417,
+  "exhibitor": "Raj Cooling Systems Pvt Ltd",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "904",
+  "numbers": [
+   "904"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 254.85,
+  "w": 13.93,
+  "h": 7.94,
+  "size": "14x8",
+  "area": 111,
+  "exhibitor": "Crystal Corporation",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "905",
+  "numbers": [
+   "905"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 254.85,
+  "w": 13.93,
+  "h": 9.95,
+  "size": "14x10",
+  "area": 139,
+  "exhibitor": "Global Fibretech Pvt Ltd",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "906",
+  "numbers": [
+   "906"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 254.85,
+  "w": 11.92,
+  "h": 11.96,
+  "size": "12x12",
+  "area": 143,
+  "exhibitor": "Tent Bazzar",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "907",
+  "numbers": [
+   "907"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 266.84,
+  "w": 11.92,
+  "h": 5.96,
+  "size": "12x6",
+  "area": 71,
+  "exhibitor": "Sunehri",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "908",
+  "numbers": [
+   "908"
+  ],
+  "hall": 9,
+  "x": 177.62,
+  "y": 264.87,
+  "w": 6.95,
+  "h": 7.94,
+  "size": "8x7",
+  "area": 55,
+  "exhibitor": "Sunehri",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "908A",
+  "numbers": [
+   "908A"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 264.87,
+  "w": 6.95,
+  "h": 7.94,
+  "size": "8x7",
+  "area": 55,
+  "exhibitor": "Atlantic Agro",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "909",
+  "numbers": [
+   "909"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 262.85,
+  "w": 13.93,
+  "h": 9.95,
+  "size": "14x10",
+  "area": 139,
+  "exhibitor": "WPS",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "910",
+  "numbers": [
+   "910"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 276.86,
+  "w": 13.93,
+  "h": 5.93,
+  "size": "14x6",
+  "area": 83,
+  "exhibitor": "WPS",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "911",
+  "numbers": [
+   "911"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 276.86,
+  "w": 13.93,
+  "h": 5.93,
+  "size": "14x6",
+  "area": 83,
+  "exhibitor": "Global Fibretech Pvt Ltd",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "912",
+  "numbers": [
+   "912"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 276.86,
+  "w": 11.92,
+  "h": 5.93,
+  "size": "12x6",
+  "area": 71,
+  "exhibitor": "Goran",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "913",
+  "numbers": [
+   "913"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 282.86,
+  "w": 11.92,
+  "h": 4.94,
+  "size": "12x5",
+  "area": 59,
+  "exhibitor": "KCK Textile",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "914",
+  "numbers": [
+   "914"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 282.86,
+  "w": 13.93,
+  "h": 4.94,
+  "size": "14x5",
+  "area": 69,
+  "exhibitor": "Global Fibretech Pvt Ltd",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "915",
+  "numbers": [
+   "915"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 282.86,
+  "w": 13.93,
+  "h": 4.94,
+  "size": "14x5",
+  "area": 69,
+  "exhibitor": "WPS",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "916",
+  "numbers": [
+   "916"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 291.85,
+  "w": 6.91,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Gujarat Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "917",
+  "numbers": [
+   "917"
+  ],
+  "hall": 9,
+  "x": 160.62,
+  "y": 291.85,
+  "w": 6.95,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Croton Plast",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "918",
+  "numbers": [
+   "918"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 291.85,
+  "w": 6.91,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Croton Plast",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "919",
+  "numbers": [
+   "919"
+  ],
+  "hall": 9,
+  "x": 177.62,
+  "y": 291.85,
+  "w": 6.95,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Hardik Enterprises",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "920",
+  "numbers": [
+   "920"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 291.85,
+  "w": 11.92,
+  "h": 2.93,
+  "size": "12x3",
+  "area": 35,
+  "exhibitor": "KCK Textile",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "921",
+  "numbers": [
+   "921"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 294.85,
+  "w": 11.92,
+  "h": 2.96,
+  "size": "12x3",
+  "area": 35,
+  "exhibitor": "Sajid Tent",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "922",
+  "numbers": [
+   "922"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 301.84,
+  "w": 11.96,
+  "h": 2.96,
+  "size": "12x3",
+  "area": 35,
+  "exhibitor": "Patel Lights",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "923",
+  "numbers": [
+   "923"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 304.83,
+  "w": 11.96,
+  "h": 1.98,
+  "size": "12x2",
+  "area": 24,
+  "exhibitor": "Patel Lights",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "924",
+  "numbers": [
+   "924"
+  ],
+  "hall": 9,
+  "x": 177.62,
+  "y": 301.84,
+  "w": 6.95,
+  "h": 4.97,
+  "size": "7x5",
+  "area": 35,
+  "exhibitor": "Abi Crafts",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "925",
+  "numbers": [
+   "925"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 301.84,
+  "w": 6.91,
+  "h": 4.97,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "Abi Crafts",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "926",
+  "numbers": [
+   "926"
+  ],
+  "hall": 9,
+  "x": 160.62,
+  "y": 301.84,
+  "w": 6.95,
+  "h": 4.97,
+  "size": "7x5",
+  "area": 35,
+  "exhibitor": "Mukat Tent",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "927",
+  "numbers": [
+   "927"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 301.84,
+  "w": 6.91,
+  "h": 4.97,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "ICH",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "928",
+  "numbers": [
+   "928"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "SH",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "929",
+  "numbers": [
+   "929"
+  ],
+  "hall": 9,
+  "x": 158.61,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "SKE",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "930",
+  "numbers": [
+   "930"
+  ],
+  "hall": 9,
+  "x": 162.63,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Uvesh",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "931",
+  "numbers": [
+   "931"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Sonu Candle",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "932",
+  "numbers": [
+   "932"
+  ],
+  "hall": 9,
+  "x": 175.61,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Shubh",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "933",
+  "numbers": [
+   "933"
+  ],
+  "hall": 9,
+  "x": 179.63,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "JP Tex",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "934",
+  "numbers": [
+   "934"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 310.87,
+  "w": 11.96,
+  "h": 2.93,
+  "size": "12x3",
+  "area": 35,
+  "exhibitor": "Heena Enterprise",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "935",
+  "numbers": [
+   "935"
+  ],
+  "hall": 9,
+  "x": 188.63,
+  "y": 313.87,
+  "w": 11.96,
+  "h": 2.93,
+  "size": "12x3",
+  "area": 35,
+  "exhibitor": "Green Decor",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "936",
+  "numbers": [
+   "936"
+  ],
+  "hall": 9,
+  "x": 179.63,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "M P Fabricators",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "937",
+  "numbers": [
+   "937"
+  ],
+  "hall": 9,
+  "x": 175.61,
+  "y": 313.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "M P Fabricators",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "938",
+  "numbers": [
+   "938"
+  ],
+  "hall": 9,
+  "x": 170.64,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "National Decor",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "939",
+  "numbers": [
+   "939"
+  ],
+  "hall": 9,
+  "x": 162.63,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Uvesh",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "940",
+  "numbers": [
+   "940"
+  ],
+  "hall": 9,
+  "x": 158.61,
+  "y": 313.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Aayush Agency",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "941",
+  "numbers": [
+   "941"
+  ],
+  "hall": 9,
+  "x": 153.63,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "SH",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "942",
+  "numbers": [
+   "942"
+  ],
+  "hall": 9,
+  "x": 152.61,
+  "y": 320.82,
+  "w": 9.95,
+  "h": 2.96,
+  "size": "10x3",
+  "area": 29,
+  "exhibitor": "Kapsun",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "943",
+  "numbers": [
+   "943"
+  ],
+  "hall": 9,
+  "x": 162.63,
+  "y": 320.82,
+  "w": 9.95,
+  "h": 2.96,
+  "size": "10x3",
+  "area": 29,
+  "exhibitor": "Kapsun",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "944",
+  "numbers": [
+   "944"
+  ],
+  "hall": 9,
+  "x": 181.61,
+  "y": 320.85,
+  "w": 9.95,
+  "h": 2.96,
+  "size": "10x3",
+  "area": 29,
+  "exhibitor": "Green Decor",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "A1",
+  "numbers": [
+   "A1"
+  ],
+  "hall": 9,
+  "x": 152.61,
+  "y": 206.87,
+  "w": 14.96,
+  "h": 8.93,
+  "size": "15x9",
+  "area": 134,
+  "exhibitor": "Shiva Carpets",
+  "sector": "carpets-flooring",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "B1",
+  "numbers": [
+   "B1"
+  ],
+  "hall": 9,
+  "x": 184.61,
+  "y": 210.85,
+  "w": 5.96,
+  "h": 4.94,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "Raj Flowers LLP",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1001",
+  "numbers": [
+   "1001"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 220.84,
+  "w": 13.97,
+  "h": 29.95,
+  "size": "30x14",
+  "area": 418,
+  "exhibitor": "Maruti Carpet",
+  "sector": "carpets-flooring",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1002",
+  "numbers": [
+   "1002"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 220.84,
+  "w": 13.93,
+  "h": 29.95,
+  "size": "30x14",
+  "area": 417,
+  "exhibitor": "Interiors & More",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1003",
+  "numbers": [
+   "1003"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 220.84,
+  "w": 10.94,
+  "h": 29.95,
+  "size": "30x11",
+  "area": 328,
+  "exhibitor": "Chawla Carpets",
+  "sector": "carpets-flooring",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1004",
+  "numbers": [
+   "1004"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 264.87,
+  "w": 10.94,
+  "h": 7.94,
+  "size": "11x8",
+  "area": 87,
+  "exhibitor": "Shreeji Decor",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1005",
+  "numbers": [
+   "1005"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 254.85,
+  "w": 10.94,
+  "h": 9.95,
+  "size": "11x10",
+  "area": 109,
+  "exhibitor": "Orient Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1006",
+  "numbers": [
+   "1006"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 254.85,
+  "w": 13.93,
+  "h": 11.96,
+  "size": "14x12",
+  "area": 167,
+  "exhibitor": "Archana Flowers",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1007",
+  "numbers": [
+   "1007"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 266.84,
+  "w": 13.93,
+  "h": 5.96,
+  "size": "14x6",
+  "area": 83,
+  "exhibitor": "Smart Traders",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1008",
+  "numbers": [
+   "1008"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 254.85,
+  "w": 13.97,
+  "h": 9.95,
+  "size": "14x10",
+  "area": 139,
+  "exhibitor": "AJ",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1009",
+  "numbers": [
+   "1009"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 264.87,
+  "w": 13.97,
+  "h": 7.94,
+  "size": "14x8",
+  "area": 111,
+  "exhibitor": "Shrey Decor",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1010",
+  "numbers": [
+   "1010"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 276.86,
+  "w": 13.97,
+  "h": 5.93,
+  "size": "14x6",
+  "area": 83,
+  "exhibitor": "Kashish Sofa",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1011",
+  "numbers": [
+   "1011"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 276.86,
+  "w": 13.93,
+  "h": 5.93,
+  "size": "14x6",
+  "area": 83,
+  "exhibitor": "J P Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1012",
+  "numbers": [
+   "1012"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 276.86,
+  "w": 10.94,
+  "h": 5.93,
+  "size": "11x6",
+  "area": 65,
+  "exhibitor": "Krishna Agency",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1013",
+  "numbers": [
+   "1013"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 282.86,
+  "w": 10.94,
+  "h": 4.94,
+  "size": "11x5",
+  "area": 54,
+  "exhibitor": "Krishna Agency",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1014",
+  "numbers": [
+   "1014"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 282.86,
+  "w": 13.93,
+  "h": 4.94,
+  "size": "14x5",
+  "area": 69,
+  "exhibitor": "Safina Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1015",
+  "numbers": [
+   "1015"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 282.86,
+  "w": 13.97,
+  "h": 4.94,
+  "size": "14x5",
+  "area": 69,
+  "exhibitor": "Super Grass",
+  "sector": "carpets-flooring",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1016",
+  "numbers": [
+   "1016"
+  ],
+  "hall": 10,
+  "x": 142.63,
+  "y": 291.85,
+  "w": 6.95,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Sandip Kantilala",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1017",
+  "numbers": [
+   "1017"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 291.85,
+  "w": 6.95,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Shiv Steel",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1018",
+  "numbers": [
+   "1018"
+  ],
+  "hall": 10,
+  "x": 125.62,
+  "y": 291.85,
+  "w": 6.95,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Back Drop",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1019",
+  "numbers": [
+   "1019"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 291.85,
+  "w": 6.91,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Back Drop",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1020",
+  "numbers": [
+   "1020"
+  ],
+  "hall": 10,
+  "x": 110.63,
+  "y": 291.85,
+  "w": 4.94,
+  "h": 5.96,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "National Plastics",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1021",
+  "numbers": [
+   "1021"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 291.85,
+  "w": 5.93,
+  "h": 5.96,
+  "size": "6x6",
+  "area": 35,
+  "exhibitor": "National Plastics",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1022",
+  "numbers": [
+   "1022"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 301.84,
+  "w": 5.93,
+  "h": 4.97,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "Uniq Art",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1023",
+  "numbers": [
+   "1023"
+  ],
+  "hall": 10,
+  "x": 110.63,
+  "y": 301.84,
+  "w": 4.94,
+  "h": 4.97,
+  "size": "5x5",
+  "area": 25,
+  "exhibitor": "Moksh Tarpaulin",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1024",
+  "numbers": [
+   "1024"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 301.84,
+  "w": 7.94,
+  "h": 4.97,
+  "size": "8x5",
+  "area": 39,
+  "exhibitor": "Paul Sons",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1025",
+  "numbers": [
+   "1025"
+  ],
+  "hall": 10,
+  "x": 126.61,
+  "y": 301.84,
+  "w": 5.96,
+  "h": 4.97,
+  "size": "6x5",
+  "area": 30,
+  "exhibitor": "Awax Studio",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1026",
+  "numbers": [
+   "1026"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 301.84,
+  "w": 6.95,
+  "h": 4.97,
+  "size": "7x5",
+  "area": 35,
+  "exhibitor": "SB",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1027",
+  "numbers": [
+   "1027"
+  ],
+  "hall": 10,
+  "x": 142.63,
+  "y": 301.84,
+  "w": 6.95,
+  "h": 4.97,
+  "size": "7x5",
+  "area": 35,
+  "exhibitor": "MK Tent Supplier",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1028",
+  "numbers": [
+   "1028"
+  ],
+  "hall": 10,
+  "x": 144.64,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Big Chef",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1029",
+  "numbers": [
+   "1029"
+  ],
+  "hall": 10,
+  "x": 140.62,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Jeevan Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1030",
+  "numbers": [
+   "1030"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 310.87,
+  "w": 4.97,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Jeevan Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1031",
+  "numbers": [
+   "1031"
+  ],
+  "hall": 10,
+  "x": 127.63,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "SHE",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1032",
+  "numbers": [
+   "1032"
+  ],
+  "hall": 10,
+  "x": 123.61,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Shriji",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1033",
+  "numbers": [
+   "1033"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Shriji",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1034",
+  "numbers": [
+   "1034"
+  ],
+  "hall": 10,
+  "x": 111.62,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Furkan",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1035",
+  "numbers": [
+   "1035"
+  ],
+  "hall": 10,
+  "x": 107.63,
+  "y": 310.87,
+  "w": 3.92,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "Snwac Inc.",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1036",
+  "numbers": [
+   "1036"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 310.87,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "Snwac Inc.",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1037",
+  "numbers": [
+   "1037"
+  ],
+  "hall": 10,
+  "x": 104.63,
+  "y": 313.87,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "Snwac Inc.",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1038",
+  "numbers": [
+   "1038"
+  ],
+  "hall": 10,
+  "x": 107.63,
+  "y": 313.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Snwac Inc.",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1039",
+  "numbers": [
+   "1039"
+  ],
+  "hall": 10,
+  "x": 111.62,
+  "y": 313.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Vishal",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1040",
+  "numbers": [
+   "1040"
+  ],
+  "hall": 10,
+  "x": 118.64,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "KRS",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1041",
+  "numbers": [
+   "1041"
+  ],
+  "hall": 10,
+  "x": 123.61,
+  "y": 313.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Rani Enterprise",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1042",
+  "numbers": [
+   "1042"
+  ],
+  "hall": 10,
+  "x": 127.63,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Taj Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1043",
+  "numbers": [
+   "1043"
+  ],
+  "hall": 10,
+  "x": 135.61,
+  "y": 313.87,
+  "w": 4.97,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Vishal Enterprises",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1044",
+  "numbers": [
+   "1044"
+  ],
+  "hall": 10,
+  "x": 140.62,
+  "y": 313.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Mintu Textile",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1045",
+  "numbers": [
+   "1045"
+  ],
+  "hall": 10,
+  "x": 144.64,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "New Art India",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1046",
+  "numbers": [
+   "1046"
+  ],
+  "hall": 10,
+  "x": 133.63,
+  "y": 320.85,
+  "w": 9.95,
+  "h": 2.96,
+  "size": "10x3",
+  "area": 29,
+  "exhibitor": "Kapsun",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1047",
+  "numbers": [
+   "1047"
+  ],
+  "hall": 10,
+  "x": 109.61,
+  "y": 320.85,
+  "w": 10.97,
+  "h": 2.96,
+  "size": "11x3",
+  "area": 33,
+  "exhibitor": "Kapsun",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1048",
+  "numbers": [
+   "1048"
+  ],
+  "hall": 10,
+  "x": 101.64,
+  "y": 320.85,
+  "w": 7.94,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Kapsun",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "A2",
+  "numbers": [
+   "A2"
+  ],
+  "hall": 10,
+  "x": 103.61,
+  "y": 206.87,
+  "w": 19.97,
+  "h": 8.93,
+  "size": "20x9",
+  "area": 178,
+  "exhibitor": "NVC",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "B2",
+  "numbers": [
+   "B2"
+  ],
+  "hall": 10,
+  "x": 132.61,
+  "y": 210.85,
+  "w": 8.96,
+  "h": 4.94,
+  "size": "9x5",
+  "area": 44,
+  "exhibitor": "Wonderplast",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1101",
+  "numbers": [
+   "1101"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 220.84,
+  "w": 14.96,
+  "h": 14.96,
+  "size": "15x15",
+  "area": 224,
+  "exhibitor": "Mahalaxmi Dying & Tent Works",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1102",
+  "numbers": [
+   "1102"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 220.84,
+  "w": 14.96,
+  "h": 14.96,
+  "size": "15x15",
+  "area": 224,
+  "exhibitor": "Sagar Textiles",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1103",
+  "numbers": [
+   "1103"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 220.84,
+  "w": 8.93,
+  "h": 14.96,
+  "size": "15x9",
+  "area": 134,
+  "exhibitor": "AXT",
+  "sector": "general",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1104",
+  "numbers": [
+   "1104"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 239.85,
+  "w": 8.93,
+  "h": 10.94,
+  "size": "11x9",
+  "area": 98,
+  "exhibitor": "Kohinoor",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1105",
+  "numbers": [
+   "1105"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 239.85,
+  "w": 14.96,
+  "h": 10.94,
+  "size": "15x11",
+  "area": 164,
+  "exhibitor": "Jindal",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1106",
+  "numbers": [
+   "1106"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 239.85,
+  "w": 14.96,
+  "h": 10.94,
+  "size": "15x11",
+  "area": 164,
+  "exhibitor": "Jamnadas & Co",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1107",
+  "numbers": [
+   "1107"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 254.85,
+  "w": 4.94,
+  "h": 9.95,
+  "size": "10x5",
+  "area": 49,
+  "exhibitor": "JMB",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1107B",
+  "numbers": [
+   "1107B"
+  ],
+  "hall": 11,
+  "x": 90.63,
+  "y": 254.85,
+  "w": 9.95,
+  "h": 9.95,
+  "size": "10x10",
+  "area": 99,
+  "exhibitor": "BS Tent",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1108",
+  "numbers": [
+   "1108"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 254.85,
+  "w": 14.96,
+  "h": 9.95,
+  "size": "15x10",
+  "area": 149,
+  "exhibitor": "Twins Sky Fabric",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1109",
+  "numbers": [
+   "1109"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 254.85,
+  "w": 8.93,
+  "h": 9.95,
+  "size": "10x9",
+  "area": 89,
+  "exhibitor": "Taiyabi Art",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1110",
+  "numbers": [
+   "1110"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 264.87,
+  "w": 8.93,
+  "h": 7.94,
+  "size": "9x8",
+  "area": 71,
+  "exhibitor": "HJT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1111",
+  "numbers": [
+   "1111"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 264.87,
+  "w": 7.94,
+  "h": 7.94,
+  "size": "8x8",
+  "area": 63,
+  "exhibitor": "Vidhya Print",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1111A",
+  "numbers": [
+   "1111A"
+  ],
+  "hall": 11,
+  "x": 75.64,
+  "y": 264.87,
+  "w": 6.95,
+  "h": 7.94,
+  "size": "8x7",
+  "area": 55,
+  "exhibitor": "Jogi",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1112",
+  "numbers": [
+   "1112"
+  ],
+  "hall": 11,
+  "x": 92.6,
+  "y": 264.87,
+  "w": 7.97,
+  "h": 7.94,
+  "size": "8x8",
+  "area": 63,
+  "exhibitor": "Sunrise Industries",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1112A",
+  "numbers": [
+   "1112A"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 264.87,
+  "w": 6.95,
+  "h": 7.94,
+  "size": "8x7",
+  "area": 55,
+  "exhibitor": "Moon Air Cooler",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1113",
+  "numbers": [
+   "1113"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 276.86,
+  "w": 14.96,
+  "h": 5.93,
+  "size": "15x6",
+  "area": 89,
+  "exhibitor": "SBM",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1114",
+  "numbers": [
+   "1114"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 276.86,
+  "w": 14.96,
+  "h": 5.93,
+  "size": "15x6",
+  "area": 89,
+  "exhibitor": "Jay Gurudev",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1115",
+  "numbers": [
+   "1115"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 276.86,
+  "w": 8.93,
+  "h": 5.93,
+  "size": "9x6",
+  "area": 53,
+  "exhibitor": "ALK",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1116",
+  "numbers": [
+   "1116"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 282.86,
+  "w": 8.93,
+  "h": 4.94,
+  "size": "9x5",
+  "area": 44,
+  "exhibitor": "Lilac",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1117",
+  "numbers": [
+   "1117"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 282.86,
+  "w": 6.95,
+  "h": 4.94,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "Tent India",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1117A",
+  "numbers": [
+   "1117A"
+  ],
+  "hall": 11,
+  "x": 74.61,
+  "y": 282.86,
+  "w": 7.97,
+  "h": 4.94,
+  "size": "8x5",
+  "area": 39,
+  "exhibitor": "Palak",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1118",
+  "numbers": [
+   "1118"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 282.86,
+  "w": 14.96,
+  "h": 4.94,
+  "size": "15x5",
+  "area": 74,
+  "exhibitor": "SBM",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1119",
+  "numbers": [
+   "1119"
+  ],
+  "hall": 11,
+  "x": 93.63,
+  "y": 291.85,
+  "w": 6.95,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Monu Enterprises",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1120",
+  "numbers": [
+   "1120"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 291.85,
+  "w": 7.94,
+  "h": 5.96,
+  "size": "8x6",
+  "area": 47,
+  "exhibitor": "Mamta Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1121",
+  "numbers": [
+   "1121"
+  ],
+  "hall": 11,
+  "x": 75.64,
+  "y": 291.85,
+  "w": 6.95,
+  "h": 5.96,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Mamta Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1122",
+  "numbers": [
+   "1122"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 291.85,
+  "w": 7.94,
+  "h": 5.96,
+  "size": "8x6",
+  "area": 47,
+  "exhibitor": "Mamta Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1123",
+  "numbers": [
+   "1123"
+  ],
+  "hall": 11,
+  "x": 59.62,
+  "y": 291.85,
+  "w": 4.94,
+  "h": 5.96,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "Kaba Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1124",
+  "numbers": [
+   "1124"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 291.85,
+  "w": 3.92,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "Kaba Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1125",
+  "numbers": [
+   "1125"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 301.84,
+  "w": 3.92,
+  "h": 4.97,
+  "size": "5x4",
+  "area": 19,
+  "exhibitor": "Ogi Interiors",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1126",
+  "numbers": [
+   "1126"
+  ],
+  "hall": 11,
+  "x": 59.62,
+  "y": 301.84,
+  "w": 4.94,
+  "h": 4.97,
+  "size": "5x5",
+  "area": 25,
+  "exhibitor": "Palco",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1127",
+  "numbers": [
+   "1127"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 301.84,
+  "w": 7.94,
+  "h": 4.97,
+  "size": "8x5",
+  "area": 39,
+  "exhibitor": "Kashi Art",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1128",
+  "numbers": [
+   "1128"
+  ],
+  "hall": 11,
+  "x": 75.64,
+  "y": 301.84,
+  "w": 6.95,
+  "h": 4.97,
+  "size": "7x5",
+  "area": 35,
+  "exhibitor": "Shanvi Enterprises",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1129",
+  "numbers": [
+   "1129"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 301.84,
+  "w": 7.94,
+  "h": 4.97,
+  "size": "8x5",
+  "area": 39,
+  "exhibitor": "Wood Luxur",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1130",
+  "numbers": [
+   "1130"
+  ],
+  "hall": 11,
+  "x": 93.63,
+  "y": 301.84,
+  "w": 6.95,
+  "h": 4.97,
+  "size": "7x5",
+  "area": 35,
+  "exhibitor": "Kalsi",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1131",
+  "numbers": [
+   "1131"
+  ],
+  "hall": 11,
+  "x": 95.64,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Iron View",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1132",
+  "numbers": [
+   "1132"
+  ],
+  "hall": 11,
+  "x": 90.63,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Iron View",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1133",
+  "numbers": [
+   "1133"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Iron View",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1134",
+  "numbers": [
+   "1134"
+  ],
+  "hall": 11,
+  "x": 77.61,
+  "y": 310.87,
+  "w": 4.97,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Rara Brother",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1135",
+  "numbers": [
+   "1135"
+  ],
+  "hall": 11,
+  "x": 72.64,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "As Aircon",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1136",
+  "numbers": [
+   "1136"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "As Aircon",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1137",
+  "numbers": [
+   "1137"
+  ],
+  "hall": 11,
+  "x": 59.62,
+  "y": 310.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "SK Star Arts",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1138",
+  "numbers": [
+   "1138"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 310.87,
+  "w": 3.92,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "HQM",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1139",
+  "numbers": [
+   "1139"
+  ],
+  "hall": 11,
+  "x": 55.63,
+  "y": 313.87,
+  "w": 3.92,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "RK Handloom",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1140",
+  "numbers": [
+   "1140"
+  ],
+  "hall": 11,
+  "x": 59.62,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "SK Star Arts",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1141",
+  "numbers": [
+   "1141"
+  ],
+  "hall": 11,
+  "x": 67.63,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "As Aircon",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1142",
+  "numbers": [
+   "1142"
+  ],
+  "hall": 11,
+  "x": 72.64,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "As Aircon",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1143",
+  "numbers": [
+   "1143"
+  ],
+  "hall": 11,
+  "x": 77.61,
+  "y": 313.87,
+  "w": 4.97,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Rara Brother",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1144",
+  "numbers": [
+   "1144"
+  ],
+  "hall": 11,
+  "x": 85.62,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Devkinandan",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1145",
+  "numbers": [
+   "1145"
+  ],
+  "hall": 11,
+  "x": 90.63,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "MPL",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1146",
+  "numbers": [
+   "1146"
+  ],
+  "hall": 11,
+  "x": 95.64,
+  "y": 313.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "AH",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1147",
+  "numbers": [
+   "1147"
+  ],
+  "hall": 11,
+  "x": 96.63,
+  "y": 320.85,
+  "w": 4.94,
+  "h": 2.96,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "De'decorista",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1148",
+  "numbers": [
+   "1148"
+  ],
+  "hall": 11,
+  "x": 88.62,
+  "y": 320.85,
+  "w": 7.94,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Jatin Textile",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1149",
+  "numbers": [
+   "1149"
+  ],
+  "hall": 11,
+  "x": 80.61,
+  "y": 320.85,
+  "w": 7.94,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Vigorus Pvt Ltd",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1150",
+  "numbers": [
+   "1150"
+  ],
+  "hall": 11,
+  "x": 63.61,
+  "y": 320.85,
+  "w": 7.97,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Vishal",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "A3",
+  "numbers": [
+   "A3"
+  ],
+  "hall": 11,
+  "x": 81.63,
+  "y": 206.87,
+  "w": 19.93,
+  "h": 8.93,
+  "size": "20x9",
+  "area": 178,
+  "exhibitor": "MD (logo)",
+  "sector": "general",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "B3",
+  "numbers": [
+   "B3"
+  ],
+  "hall": 11,
+  "x": 63.61,
+  "y": 211.84,
+  "w": 8.96,
+  "h": 3.95,
+  "size": "9x4",
+  "area": 35,
+  "exhibitor": "Shubham Non Wovens (Sahil International)",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1201",
+  "numbers": [
+   "1201"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 220.84,
+  "w": 6.95,
+  "h": 14.96,
+  "size": "15x7",
+  "area": 104,
+  "exhibitor": "Garden's Need",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1202",
+  "numbers": [
+   "1202"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 220.84,
+  "w": 6.95,
+  "h": 14.96,
+  "size": "15x7",
+  "area": 104,
+  "exhibitor": "Mihir Fountains (Mihir Engineering Co)",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1203",
+  "numbers": [
+   "1203"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 220.84,
+  "w": 8.96,
+  "h": 14.96,
+  "size": "15x9",
+  "area": 134,
+  "exhibitor": "Obeetee Carpets & Home",
+  "sector": "carpets-flooring",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1204",
+  "numbers": [
+   "1204"
+  ],
+  "hall": 12,
+  "x": 10.62,
+  "y": 220.84,
+  "w": 7.94,
+  "h": 14.96,
+  "size": "15x8",
+  "area": 119,
+  "exhibitor": "TentMart",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1205",
+  "numbers": [
+   "1205"
+  ],
+  "hall": 12,
+  "x": 10.62,
+  "y": 239.85,
+  "w": 7.94,
+  "h": 5.93,
+  "size": "8x6",
+  "area": 47,
+  "exhibitor": "KS Textile",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1206",
+  "numbers": [
+   "1206"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 239.85,
+  "w": 8.96,
+  "h": 5.93,
+  "size": "9x6",
+  "area": 53,
+  "exhibitor": "Capital Industries",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1207",
+  "numbers": [
+   "1207"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 239.85,
+  "w": 6.95,
+  "h": 5.93,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Mihir Eng",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1208",
+  "numbers": [
+   "1208"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 239.85,
+  "w": 6.95,
+  "h": 5.93,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Barkat Furniture",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1209",
+  "numbers": [
+   "1209"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 245.85,
+  "w": 6.95,
+  "h": 4.94,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "Barkat Furniture",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1210",
+  "numbers": [
+   "1210"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 245.85,
+  "w": 6.95,
+  "h": 4.94,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "Vizamo Plast India",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1211",
+  "numbers": [
+   "1211"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 245.85,
+  "w": 8.96,
+  "h": 4.94,
+  "size": "9x5",
+  "area": 44,
+  "exhibitor": "Capital Industries",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1212",
+  "numbers": [
+   "1212"
+  ],
+  "hall": 12,
+  "x": 10.62,
+  "y": 245.85,
+  "w": 7.94,
+  "h": 4.94,
+  "size": "8x5",
+  "area": 39,
+  "exhibitor": "PRB Events",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1213",
+  "numbers": [
+   "1213"
+  ],
+  "hall": 12,
+  "x": 10.62,
+  "y": 254.85,
+  "w": 3.95,
+  "h": 7.97,
+  "size": "8x4",
+  "area": 32,
+  "exhibitor": "Bhavsar Vitthaldas Mayachand",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1214",
+  "numbers": [
+   "1214"
+  ],
+  "hall": 12,
+  "x": 14.6,
+  "y": 254.85,
+  "w": 3.95,
+  "h": 7.97,
+  "size": "8x4",
+  "area": 32,
+  "exhibitor": "GLA",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1215",
+  "numbers": [
+   "1215"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 254.85,
+  "w": 4.94,
+  "h": 7.97,
+  "size": "8x5",
+  "area": 39,
+  "exhibitor": "Decor Planner",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1216",
+  "numbers": [
+   "1216"
+  ],
+  "hall": 12,
+  "x": 26.63,
+  "y": 254.85,
+  "w": 3.95,
+  "h": 7.97,
+  "size": "8x4",
+  "area": 32,
+  "exhibitor": "SP Handicarafts",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1217",
+  "numbers": [
+   "1217"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 254.85,
+  "w": 3.95,
+  "h": 7.97,
+  "size": "8x4",
+  "area": 32,
+  "exhibitor": "MMD",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1218",
+  "numbers": [
+   "1218"
+  ],
+  "hall": 12,
+  "x": 38.63,
+  "y": 254.85,
+  "w": 2.93,
+  "h": 7.97,
+  "size": "8x3",
+  "area": 23,
+  "exhibitor": "Gautam Furniture",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1219",
+  "numbers": [
+   "1219"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 254.85,
+  "w": 6.95,
+  "h": 3.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Fleuriste",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1220",
+  "numbers": [
+   "1220"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 258.87,
+  "w": 6.95,
+  "h": 3.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Fleuriste",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1221",
+  "numbers": [
+   "1221"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 265.85,
+  "w": 6.95,
+  "h": 3.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "NAW",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1222",
+  "numbers": [
+   "1222"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 269.84,
+  "w": 6.95,
+  "h": 2.96,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "ATU",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1223",
+  "numbers": [
+   "1223"
+  ],
+  "hall": 12,
+  "x": 37.61,
+  "y": 265.85,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Nabha Advertisement",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1224",
+  "numbers": [
+   "1224"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 265.85,
+  "w": 2.96,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "Synergy Plast",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1225",
+  "numbers": [
+   "1225"
+  ],
+  "hall": 12,
+  "x": 26.63,
+  "y": 265.85,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Hariom Enterprise",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1226",
+  "numbers": [
+   "1226"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 265.85,
+  "w": 4.94,
+  "h": 3.95,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "SP Handicarafts",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1226A",
+  "numbers": [
+   "1226A"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 269.87,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Viral Creations",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1227",
+  "numbers": [
+   "1227"
+  ],
+  "hall": 12,
+  "x": 14.64,
+  "y": 265.85,
+  "w": 3.92,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Royal Mandap",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1228",
+  "numbers": [
+   "1228"
+  ],
+  "hall": 12,
+  "x": 10.62,
+  "y": 265.85,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Subham Agency",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1229",
+  "numbers": [
+   "1229"
+  ],
+  "hall": 12,
+  "x": 10.58,
+  "y": 276.86,
+  "w": 3.95,
+  "h": 10.94,
+  "size": "11x4",
+  "area": 43,
+  "exhibitor": "Classic Engineering",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1230",
+  "numbers": [
+   "1230"
+  ],
+  "hall": 12,
+  "x": 14.6,
+  "y": 276.86,
+  "w": 3.95,
+  "h": 10.94,
+  "size": "11x4",
+  "area": 43,
+  "exhibitor": "Classic Engineering",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1231",
+  "numbers": [
+   "1231"
+  ],
+  "hall": 12,
+  "x": 25.65,
+  "y": 276.86,
+  "w": 4.94,
+  "h": 5.96,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "",
+  "sector": null,
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1232",
+  "numbers": [
+   "1232"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 276.86,
+  "w": 3.95,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "",
+  "sector": null,
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1233",
+  "numbers": [
+   "1233"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 276.86,
+  "w": 3.95,
+  "h": 5.93,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "Creative Global",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1234",
+  "numbers": [
+   "1234"
+  ],
+  "hall": 12,
+  "x": 38.63,
+  "y": 276.86,
+  "w": 2.93,
+  "h": 5.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "Creative Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1235",
+  "numbers": [
+   "1235",
+   "1236"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 276.86,
+  "w": 6.95,
+  "h": 5.93,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Flower Kart",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1237",
+  "numbers": [
+   "1237"
+  ],
+  "hall": 12,
+  "x": 47.62,
+  "y": 282.86,
+  "w": 3.95,
+  "h": 4.94,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "Flower Kart",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1238",
+  "numbers": [
+   "1238"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 282.86,
+  "w": 2.93,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Wood Luxur",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1239",
+  "numbers": [
+   "1239"
+  ],
+  "hall": 12,
+  "x": 38.63,
+  "y": 282.86,
+  "w": 2.93,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Wood Luxur",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1240",
+  "numbers": [
+   "1240"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 282.86,
+  "w": 3.95,
+  "h": 4.94,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "Wood Luxur",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1241",
+  "numbers": [
+   "1241"
+  ],
+  "hall": 12,
+  "x": 26.63,
+  "y": 282.86,
+  "w": 3.95,
+  "h": 4.94,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "",
+  "sector": null,
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1242",
+  "numbers": [
+   "1242"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 282.86,
+  "w": 4.94,
+  "h": 4.94,
+  "size": "5x5",
+  "area": 24,
+  "exhibitor": "BVM Textile",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1243",
+  "numbers": [
+   "1243"
+  ],
+  "hall": 12,
+  "x": 10.62,
+  "y": 291.85,
+  "w": 3.95,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "Eleven Star Art",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1244",
+  "numbers": [
+   "1244"
+  ],
+  "hall": 12,
+  "x": 14.6,
+  "y": 291.85,
+  "w": 3.95,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "Eleven Star Art",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1245",
+  "numbers": [
+   "1245"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 291.85,
+  "w": 4.94,
+  "h": 5.96,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "WSM",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1246",
+  "numbers": [
+   "1246"
+  ],
+  "hall": 12,
+  "x": 26.63,
+  "y": 291.85,
+  "w": 3.95,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "WSM",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1247",
+  "numbers": [
+   "1247"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 291.85,
+  "w": 3.95,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "B-Brown Art",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1248",
+  "numbers": [
+   "1248"
+  ],
+  "hall": 12,
+  "x": 38.63,
+  "y": 291.85,
+  "w": 2.93,
+  "h": 5.96,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "B-Brown Art",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1249",
+  "numbers": [
+   "1249"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 291.85,
+  "w": 6.95,
+  "h": 2.93,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "Tulip",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1250",
+  "numbers": [
+   "1250"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 294.85,
+  "w": 6.95,
+  "h": 2.96,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "Tulip",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1251",
+  "numbers": [
+   "1251"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 301.84,
+  "w": 6.95,
+  "h": 2.96,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "Mahajan Steel",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1252",
+  "numbers": [
+   "1252"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 304.83,
+  "w": 6.95,
+  "h": 1.98,
+  "size": "7x2",
+  "area": 14,
+  "exhibitor": "Mahajan Steel",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1253",
+  "numbers": [
+   "1253"
+  ],
+  "hall": 12,
+  "x": 38.63,
+  "y": 301.84,
+  "w": 2.93,
+  "h": 4.97,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Impex Glass",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1254",
+  "numbers": [
+   "1254"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 301.84,
+  "w": 3.95,
+  "h": 4.97,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "Impex Glass",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1255",
+  "numbers": [
+   "1255"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 301.84,
+  "w": 8.96,
+  "h": 4.97,
+  "size": "9x5",
+  "area": 45,
+  "exhibitor": "K J Plast",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1256",
+  "numbers": [
+   "1256"
+  ],
+  "hall": 12,
+  "x": 14.64,
+  "y": 301.84,
+  "w": 3.92,
+  "h": 4.97,
+  "size": "5x4",
+  "area": 19,
+  "exhibitor": "Jai Carpets & Interiors",
+  "sector": "carpets-flooring",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1257",
+  "numbers": [
+   "1257"
+  ],
+  "hall": 12,
+  "x": 10.62,
+  "y": 301.84,
+  "w": 3.95,
+  "h": 4.97,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "Jai Carpets & Interiors",
+  "sector": "carpets-flooring",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1258",
+  "numbers": [
+   "1258"
+  ],
+  "hall": 12,
+  "x": 10.62,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 5.93,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "The Wow Surprise",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1259",
+  "numbers": [
+   "1259"
+  ],
+  "hall": 12,
+  "x": 14.6,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 5.93,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "The Wow Surprise",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1260",
+  "numbers": [
+   "1260"
+  ],
+  "hall": 12,
+  "x": 21.63,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 5.93,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "The Wow Surprise",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1261",
+  "numbers": [
+   "1261"
+  ],
+  "hall": 12,
+  "x": 25.61,
+  "y": 310.87,
+  "w": 4.97,
+  "h": 5.93,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "The Wow Surprise",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1262",
+  "numbers": [
+   "1262"
+  ],
+  "hall": 12,
+  "x": 34.61,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 5.93,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "Mango Cooler",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1263",
+  "numbers": [
+   "1263"
+  ],
+  "hall": 12,
+  "x": 38.63,
+  "y": 310.87,
+  "w": 2.93,
+  "h": 5.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "Mango Cooler",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1264",
+  "numbers": [
+   "1264"
+  ],
+  "hall": 12,
+  "x": 44.63,
+  "y": 310.87,
+  "w": 2.93,
+  "h": 5.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "HAT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1264A",
+  "numbers": [
+   "1264A"
+  ],
+  "hall": 12,
+  "x": 47.62,
+  "y": 310.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "HOM",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1265",
+  "numbers": [
+   "1265"
+  ],
+  "hall": 12,
+  "x": 47.62,
+  "y": 313.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "MUG",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1266",
+  "numbers": [
+   "1266"
+  ],
+  "hall": 12,
+  "x": 47.62,
+  "y": 320.85,
+  "w": 6.95,
+  "h": 2.96,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "Gujarat Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1267",
+  "numbers": [
+   "1267"
+  ],
+  "hall": 12,
+  "x": 39.62,
+  "y": 320.85,
+  "w": 7.94,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Gujarat Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1268",
+  "numbers": [
+   "1268"
+  ],
+  "hall": 12,
+  "x": 31.61,
+  "y": 320.85,
+  "w": 7.97,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Gujarat Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1269",
+  "numbers": [
+   "1269"
+  ],
+  "hall": 12,
+  "x": 15.63,
+  "y": 320.85,
+  "w": 7.94,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "KAN",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1270",
+  "numbers": [
+   "1270"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 311.86,
+  "w": 2.96,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "NPS",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1271",
+  "numbers": [
+   "1271"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 306.85,
+  "w": 2.96,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Rani Tableware",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1272",
+  "numbers": [
+   "1272"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 301.84,
+  "w": 2.96,
+  "h": 4.97,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "SP Furnishing",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1273",
+  "numbers": [
+   "1273"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 296.86,
+  "w": 2.96,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "SP Furnishing",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1274",
+  "numbers": [
+   "1274"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 288.85,
+  "w": 2.96,
+  "h": 5.96,
+  "size": "6x3",
+  "area": 18,
+  "exhibitor": "WSE",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1275",
+  "numbers": [
+   "1275"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 280.85,
+  "w": 2.96,
+  "h": 7.94,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Mansi Flower",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1277",
+  "numbers": [
+   "1277",
+   "1276"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 270.86,
+  "w": 2.96,
+  "h": 7.94,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Rani Melamine",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1278",
+  "numbers": [
+   "1278"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 257.84,
+  "w": 2.96,
+  "h": 12.95,
+  "size": "13x3",
+  "area": 38,
+  "exhibitor": "Aanand Handloom",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1279",
+  "numbers": [
+   "1279"
+  ],
+  "hall": 12,
+  "x": 4.62,
+  "y": 241.86,
+  "w": 2.96,
+  "h": 13.93,
+  "size": "14x3",
+  "area": 41,
+  "exhibitor": "IG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1280",
+  "numbers": [
+   "1280"
+  ],
+  "hall": 12,
+  "x": 4.6,
+  "y": 220.8,
+  "w": 3.0,
+  "h": 18.0,
+  "size": "18x3",
+  "area": 54,
+  "exhibitor": "TentMart",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "A4",
+  "numbers": [
+   "A4"
+  ],
+  "hall": 12,
+  "x": 31.61,
+  "y": 206.87,
+  "w": 19.97,
+  "h": 8.93,
+  "size": "20x9",
+  "area": 178,
+  "exhibitor": "Jain Decor Pvt. Ltd.",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "B4",
+  "numbers": [
+   "B4"
+  ],
+  "hall": 12,
+  "x": 15.13,
+  "y": 210.85,
+  "w": 8.93,
+  "h": 4.94,
+  "size": "9x5",
+  "area": 44,
+  "exhibitor": "TentMart",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1400",
+  "numbers": [
+   "1400"
+  ],
+  "hall": 14,
+  "x": 140.9,
+  "y": 152.72,
+  "w": 3.95,
+  "h": 14.96,
+  "size": "15x4",
+  "area": 59,
+  "exhibitor": "Designo International",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1401",
+  "numbers": [
+   "1401"
+  ],
+  "hall": 14,
+  "x": 121.92,
+  "y": 171.7,
+  "w": 12.95,
+  "h": 16.97,
+  "size": "17x13",
+  "area": 220,
+  "exhibitor": "Padamavati",
+  "sector": "general",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1401A",
+  "numbers": [
+   "1401A"
+  ],
+  "hall": 14,
+  "x": 109.89,
+  "y": 171.7,
+  "w": 11.96,
+  "h": 16.97,
+  "size": "17x12",
+  "area": 203,
+  "exhibitor": "D&D",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1402",
+  "numbers": [
+   "1402"
+  ],
+  "hall": 14,
+  "x": 121.92,
+  "y": 152.72,
+  "w": 12.95,
+  "h": 14.96,
+  "size": "15x13",
+  "area": 194,
+  "exhibitor": "Raj Furniture",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1402B",
+  "numbers": [
+   "1402B"
+  ],
+  "hall": 14,
+  "x": 109.89,
+  "y": 152.72,
+  "w": 11.96,
+  "h": 14.96,
+  "size": "15x12",
+  "area": 179,
+  "exhibitor": "Khaitan Cooler",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1403",
+  "numbers": [
+   "1403"
+  ],
+  "hall": 14,
+  "x": 95.92,
+  "y": 152.72,
+  "w": 9.95,
+  "h": 14.96,
+  "size": "15x10",
+  "area": 149,
+  "exhibitor": "Jospo",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1404",
+  "numbers": [
+   "1404"
+  ],
+  "hall": 14,
+  "x": 95.92,
+  "y": 171.7,
+  "w": 9.95,
+  "h": 16.97,
+  "size": "17x10",
+  "area": 169,
+  "exhibitor": "Mahaveera",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1405",
+  "numbers": [
+   "1405"
+  ],
+  "hall": 14,
+  "x": 82.9,
+  "y": 171.7,
+  "w": 8.96,
+  "h": 8.96,
+  "size": "9x9",
+  "area": 80,
+  "exhibitor": "DVL",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1405A",
+  "numbers": [
+   "1405A"
+  ],
+  "hall": 14,
+  "x": 82.9,
+  "y": 180.73,
+  "w": 8.96,
+  "h": 7.94,
+  "size": "9x8",
+  "area": 71,
+  "exhibitor": "NC",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1406",
+  "numbers": [
+   "1406"
+  ],
+  "hall": 14,
+  "x": 82.9,
+  "y": 152.72,
+  "w": 8.96,
+  "h": 14.96,
+  "size": "15x9",
+  "area": 134,
+  "exhibitor": "The Decor Cafe",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1407",
+  "numbers": [
+   "1407",
+   "1408"
+  ],
+  "hall": 14,
+  "x": 70.91,
+  "y": 152.72,
+  "w": 8.96,
+  "h": 14.96,
+  "size": "15x9",
+  "area": 134,
+  "exhibitor": "The Decor Cafe",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1409",
+  "numbers": [
+   "1409"
+  ],
+  "hall": 14,
+  "x": 70.91,
+  "y": 171.7,
+  "w": 8.96,
+  "h": 8.96,
+  "size": "9x9",
+  "area": 80,
+  "exhibitor": "Vardhaman Enterprises",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1410",
+  "numbers": [
+   "1410"
+  ],
+  "hall": 14,
+  "x": 70.91,
+  "y": 180.73,
+  "w": 8.96,
+  "h": 7.94,
+  "size": "9x8",
+  "area": 71,
+  "exhibitor": "Haryana Non Woven",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1411",
+  "numbers": [
+   "1411"
+  ],
+  "hall": 14,
+  "x": 59.9,
+  "y": 180.73,
+  "w": 7.94,
+  "h": 7.94,
+  "size": "8x8",
+  "area": 63,
+  "exhibitor": "Atlas",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1412",
+  "numbers": [
+   "1412"
+  ],
+  "hall": 14,
+  "x": 59.9,
+  "y": 171.7,
+  "w": 7.97,
+  "h": 8.96,
+  "size": "9x8",
+  "area": 71,
+  "exhibitor": "JSW",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1413",
+  "numbers": [
+   "1413"
+  ],
+  "hall": 14,
+  "x": 59.9,
+  "y": 159.7,
+  "w": 7.97,
+  "h": 7.97,
+  "size": "8x8",
+  "area": 64,
+  "exhibitor": "PC",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1414",
+  "numbers": [
+   "1414"
+  ],
+  "hall": 14,
+  "x": 63.92,
+  "y": 152.72,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Jai Ambe Agency",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1414A",
+  "numbers": [
+   "1414A"
+  ],
+  "hall": 14,
+  "x": 59.9,
+  "y": 152.72,
+  "w": 3.95,
+  "h": 3.95,
+  "size": "4x4",
+  "area": 16,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1414B",
+  "numbers": [
+   "1414B"
+  ],
+  "hall": 14,
+  "x": 59.9,
+  "y": 156.74,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1415",
+  "numbers": [
+   "1415"
+  ],
+  "hall": 14,
+  "x": 52.92,
+  "y": 152.72,
+  "w": 3.95,
+  "h": 2.96,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Ekdant",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1415A",
+  "numbers": [
+   "1415A"
+  ],
+  "hall": 14,
+  "x": 49.92,
+  "y": 152.72,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1416",
+  "numbers": [
+   "1416"
+  ],
+  "hall": 14,
+  "x": 52.92,
+  "y": 155.72,
+  "w": 3.95,
+  "h": 3.95,
+  "size": "4x4",
+  "area": 16,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1417",
+  "numbers": [
+   "1417"
+  ],
+  "hall": 14,
+  "x": 52.92,
+  "y": 159.74,
+  "w": 3.95,
+  "h": 3.92,
+  "size": "4x4",
+  "area": 15,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1418",
+  "numbers": [
+   "1418"
+  ],
+  "hall": 14,
+  "x": 52.92,
+  "y": 163.72,
+  "w": 3.95,
+  "h": 3.95,
+  "size": "4x4",
+  "area": 16,
+  "exhibitor": "Sajavat Sales",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1419",
+  "numbers": [
+   "1419"
+  ],
+  "hall": 14,
+  "x": 52.92,
+  "y": 171.7,
+  "w": 3.95,
+  "h": 4.97,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "GMG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1420",
+  "numbers": [
+   "1420"
+  ],
+  "hall": 14,
+  "x": 52.92,
+  "y": 176.71,
+  "w": 3.95,
+  "h": 3.95,
+  "size": "4x4",
+  "area": 16,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1421",
+  "numbers": [
+   "1421"
+  ],
+  "hall": 14,
+  "x": 49.92,
+  "y": 180.73,
+  "w": 6.95,
+  "h": 7.94,
+  "size": "8x7",
+  "area": 55,
+  "exhibitor": "Rabbani Export",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1424",
+  "numbers": [
+   "1424"
+  ],
+  "hall": 14,
+  "x": 49.92,
+  "y": 176.71,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1425",
+  "numbers": [
+   "1425"
+  ],
+  "hall": 14,
+  "x": 49.92,
+  "y": 171.7,
+  "w": 2.93,
+  "h": 4.97,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "GMG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1428",
+  "numbers": [
+   "1428",
+   "1426"
+  ],
+  "hall": 14,
+  "x": 49.92,
+  "y": 156.7,
+  "w": 2.93,
+  "h": 10.97,
+  "size": "11x3",
+  "area": 32,
+  "exhibitor": "Vijay Steel",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1429",
+  "numbers": [
+   "1429"
+  ],
+  "hall": 14,
+  "x": 43.92,
+  "y": 152.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1429A",
+  "numbers": [
+   "1429A"
+  ],
+  "hall": 14,
+  "x": 40.92,
+  "y": 152.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1430",
+  "numbers": [
+   "1430",
+   "1431"
+  ],
+  "hall": 14,
+  "x": 43.92,
+  "y": 155.72,
+  "w": 2.93,
+  "h": 7.94,
+  "size": "8x3",
+  "area": 23,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1433",
+  "numbers": [
+   "1433"
+  ],
+  "hall": 14,
+  "x": 43.92,
+  "y": 171.7,
+  "w": 2.93,
+  "h": 4.97,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "VAG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1434",
+  "numbers": [
+   "1434"
+  ],
+  "hall": 14,
+  "x": 43.92,
+  "y": 176.71,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "VAG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1435",
+  "numbers": [
+   "1435"
+  ],
+  "hall": 14,
+  "x": 43.92,
+  "y": 180.73,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1436",
+  "numbers": [
+   "1436"
+  ],
+  "hall": 14,
+  "x": 40.92,
+  "y": 184.71,
+  "w": 5.93,
+  "h": 3.95,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "D J Impex",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1437",
+  "numbers": [
+   "1437"
+  ],
+  "hall": 14,
+  "x": 40.92,
+  "y": 180.73,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1438",
+  "numbers": [
+   "1438"
+  ],
+  "hall": 14,
+  "x": 40.92,
+  "y": 176.71,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "VAG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1439",
+  "numbers": [
+   "1439"
+  ],
+  "hall": 14,
+  "x": 40.92,
+  "y": 171.7,
+  "w": 2.93,
+  "h": 4.97,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "VAG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1440",
+  "numbers": [
+   "1440",
+   "1432"
+  ],
+  "hall": 14,
+  "x": 40.92,
+  "y": 163.72,
+  "w": 5.93,
+  "h": 3.95,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "Metro Polypeck",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1442",
+  "numbers": [
+   "1442",
+   "1441"
+  ],
+  "hall": 14,
+  "x": 40.92,
+  "y": 155.72,
+  "w": 2.93,
+  "h": 7.94,
+  "size": "8x3",
+  "area": 23,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1443",
+  "numbers": [
+   "1443"
+  ],
+  "hall": 14,
+  "x": 34.92,
+  "y": 152.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "Vison",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1444",
+  "numbers": [
+   "1444"
+  ],
+  "hall": 14,
+  "x": 34.92,
+  "y": 155.72,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1445",
+  "numbers": [
+   "1445"
+  ],
+  "hall": 14,
+  "x": 34.92,
+  "y": 159.74,
+  "w": 2.93,
+  "h": 3.92,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1446",
+  "numbers": [
+   "1446"
+  ],
+  "hall": 14,
+  "x": 34.92,
+  "y": 163.72,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Pooja Glass",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1447",
+  "numbers": [
+   "1447"
+  ],
+  "hall": 14,
+  "x": 31.89,
+  "y": 171.7,
+  "w": 5.96,
+  "h": 4.97,
+  "size": "6x5",
+  "area": 30,
+  "exhibitor": "PRG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1448",
+  "numbers": [
+   "1448"
+  ],
+  "hall": 14,
+  "x": 34.92,
+  "y": 176.71,
+  "w": 2.93,
+  "h": 2.96,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "Lexis",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1449",
+  "numbers": [
+   "1449"
+  ],
+  "hall": 14,
+  "x": 34.92,
+  "y": 179.7,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Lexis",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1450",
+  "numbers": [
+   "1450"
+  ],
+  "hall": 14,
+  "x": 31.89,
+  "y": 183.73,
+  "w": 5.96,
+  "h": 4.94,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "Lexis",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1451",
+  "numbers": [
+   "1451"
+  ],
+  "hall": 14,
+  "x": 31.89,
+  "y": 179.7,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Lexis",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1452",
+  "numbers": [
+   "1452"
+  ],
+  "hall": 14,
+  "x": 31.89,
+  "y": 176.71,
+  "w": 2.96,
+  "h": 2.96,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "Lexis",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1453",
+  "numbers": [
+   "1453"
+  ],
+  "hall": 14,
+  "x": 31.89,
+  "y": 163.72,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Pooja Glass",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1454",
+  "numbers": [
+   "1454"
+  ],
+  "hall": 14,
+  "x": 31.93,
+  "y": 159.74,
+  "w": 2.93,
+  "h": 3.92,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1455",
+  "numbers": [
+   "1455"
+  ],
+  "hall": 14,
+  "x": 31.93,
+  "y": 155.72,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1455A",
+  "numbers": [
+   "1455A"
+  ],
+  "hall": 14,
+  "x": 31.89,
+  "y": 152.72,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "Vison",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1456",
+  "numbers": [
+   "1456"
+  ],
+  "hall": 14,
+  "x": 25.89,
+  "y": 152.72,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1457",
+  "numbers": [
+   "1457"
+  ],
+  "hall": 14,
+  "x": 25.89,
+  "y": 155.72,
+  "w": 2.96,
+  "h": 2.96,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1458",
+  "numbers": [
+   "1458"
+  ],
+  "hall": 14,
+  "x": 22.9,
+  "y": 158.71,
+  "w": 5.96,
+  "h": 8.96,
+  "size": "9x6",
+  "area": 53,
+  "exhibitor": "SHG",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1461",
+  "numbers": [
+   "1461"
+  ],
+  "hall": 14,
+  "x": 22.9,
+  "y": 171.7,
+  "w": 5.96,
+  "h": 3.95,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "National Wedding",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1462",
+  "numbers": [
+   "1462"
+  ],
+  "hall": 14,
+  "x": 25.89,
+  "y": 175.72,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "National Wedding",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1463",
+  "numbers": [
+   "1463"
+  ],
+  "hall": 14,
+  "x": 25.89,
+  "y": 178.72,
+  "w": 2.96,
+  "h": 2.96,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "National Wedding",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1464",
+  "numbers": [
+   "1464"
+  ],
+  "hall": 14,
+  "x": 22.9,
+  "y": 181.72,
+  "w": 5.96,
+  "h": 6.95,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "National Wedding",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1465",
+  "numbers": [
+   "1465"
+  ],
+  "hall": 14,
+  "x": 22.9,
+  "y": 178.72,
+  "w": 2.96,
+  "h": 2.96,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "National Wedding",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1466",
+  "numbers": [
+   "1466"
+  ],
+  "hall": 14,
+  "x": 22.9,
+  "y": 175.72,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "National Wedding",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1469",
+  "numbers": [
+   "1469"
+  ],
+  "hall": 14,
+  "x": 22.9,
+  "y": 155.72,
+  "w": 2.96,
+  "h": 2.96,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1470",
+  "numbers": [
+   "1470"
+  ],
+  "hall": 14,
+  "x": 22.9,
+  "y": 152.72,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1470A",
+  "numbers": [
+   "1470A"
+  ],
+  "hall": 14,
+  "x": 129.89,
+  "y": 191.7,
+  "w": 9.98,
+  "h": 2.96,
+  "size": "10x3",
+  "area": 30,
+  "exhibitor": "CRL",
+  "sector": "general",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1471",
+  "numbers": [
+   "1471"
+  ],
+  "hall": 14,
+  "x": 111.9,
+  "y": 191.7,
+  "w": 12.95,
+  "h": 2.96,
+  "size": "13x3",
+  "area": 38,
+  "exhibitor": "Punchnan",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1472",
+  "numbers": [
+   "1472"
+  ],
+  "hall": 14,
+  "x": 97.93,
+  "y": 191.7,
+  "w": 11.92,
+  "h": 2.96,
+  "size": "12x3",
+  "area": 35,
+  "exhibitor": "Mayur Light",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1473",
+  "numbers": [
+   "1473"
+  ],
+  "hall": 14,
+  "x": 90.91,
+  "y": 191.7,
+  "w": 6.95,
+  "h": 2.96,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "Mayur Light",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1474",
+  "numbers": [
+   "1474"
+  ],
+  "hall": 14,
+  "x": 81.91,
+  "y": 191.7,
+  "w": 8.96,
+  "h": 2.96,
+  "size": "9x3",
+  "area": 27,
+  "exhibitor": "Mayur Light",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1476",
+  "numbers": [
+   "1476"
+  ],
+  "hall": 14,
+  "x": 64.91,
+  "y": 191.7,
+  "w": 9.95,
+  "h": 2.96,
+  "size": "10x3",
+  "area": 29,
+  "exhibitor": "ASH",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1477",
+  "numbers": [
+   "1477"
+  ],
+  "hall": 14,
+  "x": 58.91,
+  "y": 191.7,
+  "w": 5.93,
+  "h": 2.96,
+  "size": "6x3",
+  "area": 18,
+  "exhibitor": "Kition LED",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1478",
+  "numbers": [
+   "1478"
+  ],
+  "hall": 14,
+  "x": 52.92,
+  "y": 191.7,
+  "w": 5.93,
+  "h": 2.96,
+  "size": "6x3",
+  "area": 18,
+  "exhibitor": "SS Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1479",
+  "numbers": [
+   "1479"
+  ],
+  "hall": 14,
+  "x": 44.91,
+  "y": 191.7,
+  "w": 7.94,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "Aagaman",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1480",
+  "numbers": [
+   "1480"
+  ],
+  "hall": 14,
+  "x": 32.91,
+  "y": 191.7,
+  "w": 9.95,
+  "h": 2.96,
+  "size": "10x3",
+  "area": 29,
+  "exhibitor": "Aagaman",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1481",
+  "numbers": [
+   "1481"
+  ],
+  "hall": 14,
+  "x": 21.91,
+  "y": 191.7,
+  "w": 5.96,
+  "h": 2.96,
+  "size": "6x3",
+  "area": 18,
+  "exhibitor": "Metal Overseas",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1482",
+  "numbers": [
+   "1482"
+  ],
+  "hall": 14,
+  "x": 15.91,
+  "y": 184.71,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Fab India",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1482A",
+  "numbers": [
+   "1482A"
+  ],
+  "hall": 14,
+  "x": 15.91,
+  "y": 178.72,
+  "w": 3.95,
+  "h": 5.93,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "Samira Tent Bazar",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1483",
+  "numbers": [
+   "1483"
+  ],
+  "hall": 14,
+  "x": 15.91,
+  "y": 172.72,
+  "w": 3.95,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "Ashu Flower House",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1484",
+  "numbers": [
+   "1484"
+  ],
+  "hall": 14,
+  "x": 15.91,
+  "y": 160.73,
+  "w": 3.95,
+  "h": 7.94,
+  "size": "8x4",
+  "area": 31,
+  "exhibitor": "WSM Mirror",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1485",
+  "numbers": [
+   "1485"
+  ],
+  "hall": 14,
+  "x": 15.91,
+  "y": 153.71,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Royal Rose",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1500",
+  "numbers": [
+   "1500"
+  ],
+  "hall": 15,
+  "x": 140.9,
+  "y": 140.72,
+  "w": 3.95,
+  "h": 4.94,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "JB",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1501",
+  "numbers": [
+   "1501"
+  ],
+  "hall": 15,
+  "x": 121.92,
+  "y": 144.71,
+  "w": 12.95,
+  "h": 6.95,
+  "size": "13x7",
+  "area": 90,
+  "exhibitor": "N Labs",
+  "sector": "general",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1502",
+  "numbers": [
+   "1502"
+  ],
+  "hall": 15,
+  "x": 120.93,
+  "y": 130.7,
+  "w": 13.93,
+  "h": 10.97,
+  "size": "14x11",
+  "area": 153,
+  "exhibitor": "Bharat",
+  "sector": "general",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1503",
+  "numbers": [
+   "1503"
+  ],
+  "hall": 15,
+  "x": 120.93,
+  "y": 116.7,
+  "w": 13.93,
+  "h": 9.95,
+  "size": "14x10",
+  "area": 139,
+  "exhibitor": "Sprech",
+  "sector": "general",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1504",
+  "numbers": [
+   "1504"
+  ],
+  "hall": 15,
+  "x": 109.89,
+  "y": 116.7,
+  "w": 10.97,
+  "h": 9.95,
+  "size": "11x10",
+  "area": 109,
+  "exhibitor": "Mahavira Tent",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1505",
+  "numbers": [
+   "1505"
+  ],
+  "hall": 15,
+  "x": 109.89,
+  "y": 130.7,
+  "w": 10.97,
+  "h": 10.97,
+  "size": "11x11",
+  "area": 120,
+  "exhibitor": "ELW",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1506",
+  "numbers": [
+   "1506"
+  ],
+  "hall": 15,
+  "x": 109.89,
+  "y": 144.71,
+  "w": 11.96,
+  "h": 6.95,
+  "size": "12x7",
+  "area": 83,
+  "exhibitor": "PC",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1507",
+  "numbers": [
+   "1507"
+  ],
+  "hall": 15,
+  "x": 95.92,
+  "y": 144.71,
+  "w": 9.95,
+  "h": 6.95,
+  "size": "10x7",
+  "area": 69,
+  "exhibitor": "Artistik",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1508",
+  "numbers": [
+   "1508"
+  ],
+  "hall": 15,
+  "x": 95.92,
+  "y": 130.7,
+  "w": 9.95,
+  "h": 10.97,
+  "size": "11x10",
+  "area": 109,
+  "exhibitor": "Eco Cool",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1509",
+  "numbers": [
+   "1509"
+  ],
+  "hall": 15,
+  "x": 95.92,
+  "y": 116.7,
+  "w": 9.95,
+  "h": 9.95,
+  "size": "10x10",
+  "area": 99,
+  "exhibitor": "ZI",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1510",
+  "numbers": [
+   "1510"
+  ],
+  "hall": 15,
+  "x": 82.9,
+  "y": 116.7,
+  "w": 8.96,
+  "h": 9.95,
+  "size": "10x9",
+  "area": 89,
+  "exhibitor": "ZI",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1511",
+  "numbers": [
+   "1511"
+  ],
+  "hall": 15,
+  "x": 82.9,
+  "y": 130.7,
+  "w": 8.96,
+  "h": 5.96,
+  "size": "9x6",
+  "area": 53,
+  "exhibitor": "MT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1511A",
+  "numbers": [
+   "1511A"
+  ],
+  "hall": 15,
+  "x": 82.9,
+  "y": 136.74,
+  "w": 8.96,
+  "h": 4.94,
+  "size": "9x5",
+  "area": 44,
+  "exhibitor": "GI",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1512",
+  "numbers": [
+   "1512"
+  ],
+  "hall": 15,
+  "x": 82.9,
+  "y": 144.71,
+  "w": 8.96,
+  "h": 6.95,
+  "size": "9x7",
+  "area": 62,
+  "exhibitor": "TWC",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1513",
+  "numbers": [
+   "1513"
+  ],
+  "hall": 15,
+  "x": 74.93,
+  "y": 144.71,
+  "w": 4.94,
+  "h": 6.95,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "Cheery Fan",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1514",
+  "numbers": [
+   "1514"
+  ],
+  "hall": 15,
+  "x": 70.91,
+  "y": 144.71,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Ultra Craft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1515",
+  "numbers": [
+   "1515"
+  ],
+  "hall": 15,
+  "x": 70.91,
+  "y": 136.74,
+  "w": 8.96,
+  "h": 4.94,
+  "size": "9x5",
+  "area": 44,
+  "exhibitor": "Jagdamba Light",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1516",
+  "numbers": [
+   "1516"
+  ],
+  "hall": 15,
+  "x": 70.91,
+  "y": 130.7,
+  "w": 8.96,
+  "h": 5.96,
+  "size": "9x6",
+  "area": 53,
+  "exhibitor": "Victor",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1517",
+  "numbers": [
+   "1517"
+  ],
+  "hall": 15,
+  "x": 70.91,
+  "y": 121.71,
+  "w": 8.96,
+  "h": 4.94,
+  "size": "9x5",
+  "area": 44,
+  "exhibitor": "Deccan Prefab",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1518",
+  "numbers": [
+   "1518"
+  ],
+  "hall": 15,
+  "x": 70.91,
+  "y": 116.7,
+  "w": 8.96,
+  "h": 4.97,
+  "size": "9x5",
+  "area": 45,
+  "exhibitor": "Shakti Hydraulic",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1519",
+  "numbers": [
+   "1519"
+  ],
+  "hall": 15,
+  "x": 63.92,
+  "y": 116.7,
+  "w": 3.95,
+  "h": 4.97,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "TSB",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1520",
+  "numbers": [
+   "1520"
+  ],
+  "hall": 15,
+  "x": 63.92,
+  "y": 121.71,
+  "w": 3.95,
+  "h": 4.94,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "WRC",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1523",
+  "numbers": [
+   "1523"
+  ],
+  "hall": 15,
+  "x": 63.92,
+  "y": 144.71,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "MM Infrastructure",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1524",
+  "numbers": [
+   "1524"
+  ],
+  "hall": 15,
+  "x": 59.9,
+  "y": 144.71,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "Victs",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1526",
+  "numbers": [
+   "1526",
+   "1521",
+   "1525",
+   "1522"
+  ],
+  "hall": 15,
+  "x": 59.9,
+  "y": 130.7,
+  "w": 7.97,
+  "h": 10.97,
+  "size": "11x8",
+  "area": 87,
+  "exhibitor": "Shiv Traders",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1527",
+  "numbers": [
+   "1527"
+  ],
+  "hall": 15,
+  "x": 59.9,
+  "y": 121.71,
+  "w": 3.95,
+  "h": 4.94,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "LMP",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1528",
+  "numbers": [
+   "1528"
+  ],
+  "hall": 15,
+  "x": 59.9,
+  "y": 116.7,
+  "w": 3.95,
+  "h": 4.97,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "AIR",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1529",
+  "numbers": [
+   "1529"
+  ],
+  "hall": 15,
+  "x": 52.92,
+  "y": 116.7,
+  "w": 3.95,
+  "h": 4.97,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "Cell Age Time",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1530",
+  "numbers": [
+   "1530"
+  ],
+  "hall": 15,
+  "x": 52.92,
+  "y": 121.71,
+  "w": 3.95,
+  "h": 4.94,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "HINA",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1531",
+  "numbers": [
+   "1531"
+  ],
+  "hall": 15,
+  "x": 52.92,
+  "y": 130.7,
+  "w": 3.95,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "GS Oberoi Structure",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1532",
+  "numbers": [
+   "1532"
+  ],
+  "hall": 15,
+  "x": 52.92,
+  "y": 136.74,
+  "w": 3.95,
+  "h": 4.94,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "Jai Ambe Industries",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1533",
+  "numbers": [
+   "1533"
+  ],
+  "hall": 15,
+  "x": 52.92,
+  "y": 144.71,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "MPT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1534",
+  "numbers": [
+   "1534"
+  ],
+  "hall": 15,
+  "x": 49.92,
+  "y": 144.71,
+  "w": 2.93,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "SSD",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1535",
+  "numbers": [
+   "1535"
+  ],
+  "hall": 15,
+  "x": 49.92,
+  "y": 136.74,
+  "w": 2.93,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "Sadaan Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1536",
+  "numbers": [
+   "1536"
+  ],
+  "hall": 15,
+  "x": 49.92,
+  "y": 130.7,
+  "w": 2.93,
+  "h": 5.96,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "Classic Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1537",
+  "numbers": [
+   "1537"
+  ],
+  "hall": 15,
+  "x": 49.92,
+  "y": 121.71,
+  "w": 2.93,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "HINA",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1538",
+  "numbers": [
+   "1538"
+  ],
+  "hall": 15,
+  "x": 49.92,
+  "y": 116.7,
+  "w": 2.93,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1540",
+  "numbers": [
+   "1540"
+  ],
+  "hall": 15,
+  "x": 43.92,
+  "y": 116.7,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Hiji Technology",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1541",
+  "numbers": [
+   "1541"
+  ],
+  "hall": 15,
+  "x": 43.92,
+  "y": 120.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1542",
+  "numbers": [
+   "1542"
+  ],
+  "hall": 15,
+  "x": 43.92,
+  "y": 123.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "AIR",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1543",
+  "numbers": [
+   "1543"
+  ],
+  "hall": 15,
+  "x": 43.92,
+  "y": 130.7,
+  "w": 2.93,
+  "h": 10.97,
+  "size": "11x3",
+  "area": 32,
+  "exhibitor": "Ginni Design",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1546",
+  "numbers": [
+   "1546"
+  ],
+  "hall": 15,
+  "x": 43.92,
+  "y": 144.71,
+  "w": 2.93,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "Cheery Fan",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1547",
+  "numbers": [
+   "1547"
+  ],
+  "hall": 15,
+  "x": 40.92,
+  "y": 144.71,
+  "w": 2.93,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "Cheery Fan",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1548",
+  "numbers": [
+   "1548"
+  ],
+  "hall": 15,
+  "x": 40.92,
+  "y": 137.72,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "PR Hand Works",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1549",
+  "numbers": [
+   "1549"
+  ],
+  "hall": 15,
+  "x": 40.92,
+  "y": 134.73,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1550",
+  "numbers": [
+   "1550"
+  ],
+  "hall": 15,
+  "x": 40.92,
+  "y": 130.7,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "RVS",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1551",
+  "numbers": [
+   "1551"
+  ],
+  "hall": 15,
+  "x": 40.92,
+  "y": 123.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "AIR",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1552",
+  "numbers": [
+   "1552"
+  ],
+  "hall": 15,
+  "x": 40.92,
+  "y": 120.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1553",
+  "numbers": [
+   "1553"
+  ],
+  "hall": 15,
+  "x": 40.92,
+  "y": 116.7,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Furniture Bazar",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1554",
+  "numbers": [
+   "1554"
+  ],
+  "hall": 15,
+  "x": 34.92,
+  "y": 116.7,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "SK Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1555",
+  "numbers": [
+   "1555"
+  ],
+  "hall": 15,
+  "x": 34.92,
+  "y": 120.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1556",
+  "numbers": [
+   "1556"
+  ],
+  "hall": 15,
+  "x": 34.92,
+  "y": 123.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1557",
+  "numbers": [
+   "1557"
+  ],
+  "hall": 15,
+  "x": 34.92,
+  "y": 130.7,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1558",
+  "numbers": [
+   "1558"
+  ],
+  "hall": 15,
+  "x": 34.92,
+  "y": 134.73,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1559",
+  "numbers": [
+   "1559"
+  ],
+  "hall": 15,
+  "x": 34.92,
+  "y": 137.72,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1560",
+  "numbers": [
+   "1560"
+  ],
+  "hall": 15,
+  "x": 34.92,
+  "y": 144.71,
+  "w": 2.93,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "VESP",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1561",
+  "numbers": [
+   "1561"
+  ],
+  "hall": 15,
+  "x": 31.89,
+  "y": 144.71,
+  "w": 2.96,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "VESP",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1562",
+  "numbers": [
+   "1562"
+  ],
+  "hall": 15,
+  "x": 31.93,
+  "y": 137.72,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1563",
+  "numbers": [
+   "1563"
+  ],
+  "hall": 15,
+  "x": 31.89,
+  "y": 134.73,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "CRP",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1564",
+  "numbers": [
+   "1564"
+  ],
+  "hall": 15,
+  "x": 31.89,
+  "y": 130.7,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "M/S Himalayan Art And Crafts",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1565",
+  "numbers": [
+   "1565"
+  ],
+  "hall": 15,
+  "x": 31.89,
+  "y": 123.72,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "Cryonics India",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1566",
+  "numbers": [
+   "1566"
+  ],
+  "hall": 15,
+  "x": 31.93,
+  "y": 120.72,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1567",
+  "numbers": [
+   "1567"
+  ],
+  "hall": 15,
+  "x": 31.93,
+  "y": 116.7,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1568",
+  "numbers": [
+   "1568"
+  ],
+  "hall": 15,
+  "x": 25.89,
+  "y": 116.7,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Dev Dizital",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1569",
+  "numbers": [
+   "1569"
+  ],
+  "hall": 15,
+  "x": 25.89,
+  "y": 120.72,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1571",
+  "numbers": [
+   "1571"
+  ],
+  "hall": 15,
+  "x": 25.89,
+  "y": 130.7,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "NRT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1572",
+  "numbers": [
+   "1572"
+  ],
+  "hall": 15,
+  "x": 25.89,
+  "y": 134.73,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1573",
+  "numbers": [
+   "1573"
+  ],
+  "hall": 15,
+  "x": 25.89,
+  "y": 137.72,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Furniture Bazar",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1574",
+  "numbers": [
+   "1574"
+  ],
+  "hall": 15,
+  "x": 25.93,
+  "y": 144.71,
+  "w": 2.93,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "Krishna Overseas",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1575",
+  "numbers": [
+   "1575"
+  ],
+  "hall": 15,
+  "x": 22.9,
+  "y": 144.71,
+  "w": 2.96,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "Krishna Overseas",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1576",
+  "numbers": [
+   "1576"
+  ],
+  "hall": 15,
+  "x": 22.9,
+  "y": 137.72,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Laxmi Electrical",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1577",
+  "numbers": [
+   "1577"
+  ],
+  "hall": 15,
+  "x": 22.9,
+  "y": 134.73,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1578",
+  "numbers": [
+   "1578"
+  ],
+  "hall": 15,
+  "x": 22.9,
+  "y": 130.7,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "NRT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1579",
+  "numbers": [
+   "1579",
+   "1570"
+  ],
+  "hall": 15,
+  "x": 22.9,
+  "y": 123.72,
+  "w": 5.96,
+  "h": 2.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "NISU",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1580",
+  "numbers": [
+   "1580"
+  ],
+  "hall": 15,
+  "x": 22.9,
+  "y": 120.72,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1581",
+  "numbers": [
+   "1581"
+  ],
+  "hall": 15,
+  "x": 22.9,
+  "y": 116.7,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1583",
+  "numbers": [
+   "1583"
+  ],
+  "hall": 15,
+  "x": 15.91,
+  "y": 136.7,
+  "w": 3.95,
+  "h": 5.96,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "Decorative Ent",
+  "sector": "flowers-decor",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1584",
+  "numbers": [
+   "1584"
+  ],
+  "hall": 15,
+  "x": 15.91,
+  "y": 120.72,
+  "w": 3.95,
+  "h": 8.96,
+  "size": "9x4",
+  "area": 35,
+  "exhibitor": "Air General",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1585",
+  "numbers": [
+   "1585"
+  ],
+  "hall": 15,
+  "x": 15.91,
+  "y": 113.7,
+  "w": 3.95,
+  "h": 6.95,
+  "size": "7x4",
+  "area": 27,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1586",
+  "numbers": [
+   "1586"
+  ],
+  "hall": 15,
+  "x": 21.91,
+  "y": 109.71,
+  "w": 11.96,
+  "h": 3.95,
+  "size": "12x4",
+  "area": 47,
+  "exhibitor": "Padmawati",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1587",
+  "numbers": [
+   "1587"
+  ],
+  "hall": 15,
+  "x": 33.9,
+  "y": 109.71,
+  "w": 3.95,
+  "h": 3.95,
+  "size": "4x4",
+  "area": 16,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1588",
+  "numbers": [
+   "1588"
+  ],
+  "hall": 15,
+  "x": 37.92,
+  "y": 109.71,
+  "w": 9.95,
+  "h": 3.95,
+  "size": "10x4",
+  "area": 39,
+  "exhibitor": "Pinkcity",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1589",
+  "numbers": [
+   "1589",
+   "1590"
+  ],
+  "hall": 15,
+  "x": 53.9,
+  "y": 109.71,
+  "w": 9.95,
+  "h": 3.95,
+  "size": "10x4",
+  "area": 39,
+  "exhibitor": "Haq Metal",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1591",
+  "numbers": [
+   "1591"
+  ],
+  "hall": 15,
+  "x": 63.92,
+  "y": 109.71,
+  "w": 7.94,
+  "h": 3.95,
+  "size": "8x4",
+  "area": 31,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1592",
+  "numbers": [
+   "1592"
+  ],
+  "hall": 15,
+  "x": 71.93,
+  "y": 109.71,
+  "w": 7.94,
+  "h": 3.95,
+  "size": "8x4",
+  "area": 31,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1593",
+  "numbers": [
+   "1593"
+  ],
+  "hall": 15,
+  "x": 81.91,
+  "y": 109.71,
+  "w": 8.93,
+  "h": 3.95,
+  "size": "9x4",
+  "area": 35,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1594",
+  "numbers": [
+   "1594"
+  ],
+  "hall": 15,
+  "x": 90.91,
+  "y": 109.71,
+  "w": 8.96,
+  "h": 3.95,
+  "size": "9x4",
+  "area": 35,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1595",
+  "numbers": [
+   "1595"
+  ],
+  "hall": 15,
+  "x": 105.9,
+  "y": 109.71,
+  "w": 5.96,
+  "h": 3.95,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "Nabiya Furniture",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1596",
+  "numbers": [
+   "1596"
+  ],
+  "hall": 15,
+  "x": 111.9,
+  "y": 109.71,
+  "w": 9.95,
+  "h": 3.95,
+  "size": "10x4",
+  "area": 39,
+  "exhibitor": "VDI",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1597",
+  "numbers": [
+   "1597"
+  ],
+  "hall": 15,
+  "x": 121.92,
+  "y": 109.71,
+  "w": 12.95,
+  "h": 3.95,
+  "size": "13x4",
+  "area": 51,
+  "exhibitor": "The Light Jwel",
+  "sector": "lighting-sfx",
+  "status": "booked",
+  "premium": true,
+  "highlight": false
+ },
+ {
+  "id": "1601",
+  "numbers": [
+   "1601"
+  ],
+  "hall": 16,
+  "x": 148.38,
+  "y": 149.86,
+  "w": 2.93,
+  "h": 13.93,
+  "size": "14x3",
+  "area": 41,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1602",
+  "numbers": [
+   "1602"
+  ],
+  "hall": 16,
+  "x": 148.38,
+  "y": 142.84,
+  "w": 2.93,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1603",
+  "numbers": [
+   "1603"
+  ],
+  "hall": 16,
+  "x": 148.38,
+  "y": 133.84,
+  "w": 2.93,
+  "h": 8.96,
+  "size": "9x3",
+  "area": 26,
+  "exhibitor": "Krishna",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1604",
+  "numbers": [
+   "1604"
+  ],
+  "hall": 16,
+  "x": 148.38,
+  "y": 120.86,
+  "w": 2.93,
+  "h": 7.94,
+  "size": "8x3",
+  "area": 23,
+  "exhibitor": "Kapsun",
+  "sector": "tents-structures",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1605",
+  "numbers": [
+   "1605"
+  ],
+  "hall": 16,
+  "x": 148.38,
+  "y": 114.86,
+  "w": 2.93,
+  "h": 5.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1606",
+  "numbers": [
+   "1606"
+  ],
+  "hall": 16,
+  "x": 148.38,
+  "y": 109.85,
+  "w": 2.93,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1607",
+  "numbers": [
+   "1607"
+  ],
+  "hall": 16,
+  "x": 148.38,
+  "y": 101.85,
+  "w": 2.93,
+  "h": 7.97,
+  "size": "8x3",
+  "area": 23,
+  "exhibitor": "Chandani Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1608",
+  "numbers": [
+   "1608"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 82.87,
+  "w": 5.96,
+  "h": 2.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1609",
+  "numbers": [
+   "1609"
+  ],
+  "hall": 16,
+  "x": 160.37,
+  "y": 82.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1610",
+  "numbers": [
+   "1610"
+  ],
+  "hall": 16,
+  "x": 164.36,
+  "y": 82.87,
+  "w": 5.96,
+  "h": 2.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1611",
+  "numbers": [
+   "1611"
+  ],
+  "hall": 16,
+  "x": 170.39,
+  "y": 82.87,
+  "w": 3.92,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1612",
+  "numbers": [
+   "1612"
+  ],
+  "hall": 16,
+  "x": 174.38,
+  "y": 82.87,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1613",
+  "numbers": [
+   "1613"
+  ],
+  "hall": 16,
+  "x": 177.38,
+  "y": 82.87,
+  "w": 5.93,
+  "h": 2.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1614",
+  "numbers": [
+   "1614"
+  ],
+  "hall": 16,
+  "x": 186.37,
+  "y": 82.87,
+  "w": 6.95,
+  "h": 2.93,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1615",
+  "numbers": [
+   "1615"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 87.84,
+  "w": 2.96,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1616",
+  "numbers": [
+   "1616"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 101.85,
+  "w": 2.96,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1617",
+  "numbers": [
+   "1617"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 108.87,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1618",
+  "numbers": [
+   "1618"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 111.87,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "Elision Bloom",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1619",
+  "numbers": [
+   "1619"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 118.85,
+  "w": 2.96,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Plast Care",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1620",
+  "numbers": [
+   "1620"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 123.86,
+  "w": 2.96,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Big Chef",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1621",
+  "numbers": [
+   "1621"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 133.84,
+  "w": 2.96,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "Plast Care",
+  "sector": "catering-crockery",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1622",
+  "numbers": [
+   "1622"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 140.86,
+  "w": 2.96,
+  "h": 6.95,
+  "size": "7x3",
+  "area": 21,
+  "exhibitor": "Veer Fitness",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1623",
+  "numbers": [
+   "1623"
+  ],
+  "hall": 16,
+  "x": 196.36,
+  "y": 149.86,
+  "w": 2.96,
+  "h": 13.93,
+  "size": "14x3",
+  "area": 41,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1624",
+  "numbers": [
+   "1624"
+  ],
+  "hall": 16,
+  "x": 182.39,
+  "y": 155.86,
+  "w": 10.94,
+  "h": 7.94,
+  "size": "11x8",
+  "area": 87,
+  "exhibitor": "JD",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1625",
+  "numbers": [
+   "1625"
+  ],
+  "hall": 16,
+  "x": 169.37,
+  "y": 155.86,
+  "w": 9.95,
+  "h": 7.94,
+  "size": "10x8",
+  "area": 79,
+  "exhibitor": "JD",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1626",
+  "numbers": [
+   "1626"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 155.86,
+  "w": 11.96,
+  "h": 7.94,
+  "size": "12x8",
+  "area": 95,
+  "exhibitor": "JD",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1627",
+  "numbers": [
+   "1627"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 145.84,
+  "w": 5.93,
+  "h": 6.95,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "JT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1628",
+  "numbers": [
+   "1628"
+  ],
+  "hall": 16,
+  "x": 160.37,
+  "y": 145.84,
+  "w": 5.96,
+  "h": 6.95,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "JT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1629",
+  "numbers": [
+   "1629"
+  ],
+  "hall": 16,
+  "x": 169.37,
+  "y": 145.84,
+  "w": 4.94,
+  "h": 6.95,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "Golden Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1630",
+  "numbers": [
+   "1630"
+  ],
+  "hall": 16,
+  "x": 174.38,
+  "y": 145.84,
+  "w": 4.94,
+  "h": 6.95,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "Golden Handicraft",
+  "sector": "handicrafts-art",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1631",
+  "numbers": [
+   "1631"
+  ],
+  "hall": 16,
+  "x": 182.39,
+  "y": 145.84,
+  "w": 5.93,
+  "h": 6.95,
+  "size": "7x6",
+  "area": 41,
+  "exhibitor": "Sujata Fab",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1632",
+  "numbers": [
+   "1632"
+  ],
+  "hall": 16,
+  "x": 188.38,
+  "y": 145.84,
+  "w": 4.94,
+  "h": 6.95,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "Sujata Fab",
+  "sector": "fabrics-textiles",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1633",
+  "numbers": [
+   "1633"
+  ],
+  "hall": 16,
+  "x": 182.39,
+  "y": 132.86,
+  "w": 10.94,
+  "h": 9.95,
+  "size": "11x10",
+  "area": 109,
+  "exhibitor": "BRJ",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1634",
+  "numbers": [
+   "1634"
+  ],
+  "hall": 16,
+  "x": 169.37,
+  "y": 132.86,
+  "w": 9.95,
+  "h": 9.95,
+  "size": "10x10",
+  "area": 99,
+  "exhibitor": "RJPT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1635",
+  "numbers": [
+   "1635"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 132.86,
+  "w": 11.96,
+  "h": 9.95,
+  "size": "12x10",
+  "area": 119,
+  "exhibitor": "Baybreeze",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1636",
+  "numbers": [
+   "1636"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 118.85,
+  "w": 11.96,
+  "h": 9.95,
+  "size": "12x10",
+  "area": 119,
+  "exhibitor": "Harman Coolers",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1637",
+  "numbers": [
+   "1637"
+  ],
+  "hall": 16,
+  "x": 169.37,
+  "y": 118.85,
+  "w": 9.95,
+  "h": 9.95,
+  "size": "10x10",
+  "area": 99,
+  "exhibitor": "MT",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1638",
+  "numbers": [
+   "1638"
+  ],
+  "hall": 16,
+  "x": 182.39,
+  "y": 118.85,
+  "w": 10.94,
+  "h": 9.95,
+  "size": "11x10",
+  "area": 109,
+  "exhibitor": "KHC",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1639",
+  "numbers": [
+   "1639"
+  ],
+  "hall": 16,
+  "x": 182.39,
+  "y": 108.87,
+  "w": 10.94,
+  "h": 6.95,
+  "size": "11x7",
+  "area": 76,
+  "exhibitor": "KHC",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1640",
+  "numbers": [
+   "1640"
+  ],
+  "hall": 16,
+  "x": 169.37,
+  "y": 108.87,
+  "w": 9.95,
+  "h": 6.95,
+  "size": "10x7",
+  "area": 69,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1641",
+  "numbers": [
+   "1641"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 108.87,
+  "w": 11.96,
+  "h": 6.95,
+  "size": "12x7",
+  "area": 83,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1642",
+  "numbers": [
+   "1642"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 101.85,
+  "w": 11.96,
+  "h": 6.95,
+  "size": "12x7",
+  "area": 83,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1643",
+  "numbers": [
+   "1643"
+  ],
+  "hall": 16,
+  "x": 169.37,
+  "y": 101.85,
+  "w": 9.95,
+  "h": 6.95,
+  "size": "10x7",
+  "area": 69,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1644",
+  "numbers": [
+   "1644"
+  ],
+  "hall": 16,
+  "x": 182.39,
+  "y": 101.85,
+  "w": 10.94,
+  "h": 6.95,
+  "size": "11x7",
+  "area": 76,
+  "exhibitor": "KHC",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1645",
+  "numbers": [
+   "1645"
+  ],
+  "hall": 16,
+  "x": 187.36,
+  "y": 88.86,
+  "w": 5.96,
+  "h": 8.93,
+  "size": "9x6",
+  "area": 53,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1646",
+  "numbers": [
+   "1646"
+  ],
+  "hall": 16,
+  "x": 182.39,
+  "y": 92.85,
+  "w": 4.94,
+  "h": 4.94,
+  "size": "5x5",
+  "area": 24,
+  "exhibitor": "Bharat Sofa",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1647",
+  "numbers": [
+   "1647"
+  ],
+  "hall": 16,
+  "x": 174.38,
+  "y": 92.85,
+  "w": 4.94,
+  "h": 4.94,
+  "size": "5x5",
+  "area": 24,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1648",
+  "numbers": [
+   "1648"
+  ],
+  "hall": 16,
+  "x": 169.37,
+  "y": 92.85,
+  "w": 4.94,
+  "h": 4.94,
+  "size": "5x5",
+  "area": 24,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1649",
+  "numbers": [
+   "1649"
+  ],
+  "hall": 16,
+  "x": 160.37,
+  "y": 92.85,
+  "w": 5.96,
+  "h": 4.94,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "Supertec",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1650",
+  "numbers": [
+   "1650"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 92.85,
+  "w": 5.93,
+  "h": 4.94,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "Supertec",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1651",
+  "numbers": [
+   "1651"
+  ],
+  "hall": 16,
+  "x": 143.4,
+  "y": 88.86,
+  "w": 7.94,
+  "h": 8.93,
+  "size": "9x8",
+  "area": 71,
+  "exhibitor": "Cryptic Motors",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1652",
+  "numbers": [
+   "1652"
+  ],
+  "hall": 16,
+  "x": 154.38,
+  "y": 88.86,
+  "w": 5.93,
+  "h": 3.95,
+  "size": "6x4",
+  "area": 23,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1653",
+  "numbers": [
+   "1653"
+  ],
+  "hall": 16,
+  "x": 160.37,
+  "y": 88.86,
+  "w": 5.96,
+  "h": 3.95,
+  "size": "6x4",
+  "area": 24,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1654",
+  "numbers": [
+   "1654"
+  ],
+  "hall": 16,
+  "x": 169.37,
+  "y": 88.86,
+  "w": 4.94,
+  "h": 3.95,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1655",
+  "numbers": [
+   "1655"
+  ],
+  "hall": 16,
+  "x": 174.38,
+  "y": 88.86,
+  "w": 4.94,
+  "h": 3.95,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1656",
+  "numbers": [
+   "1656"
+  ],
+  "hall": 16,
+  "x": 182.39,
+  "y": 88.86,
+  "w": 4.94,
+  "h": 3.95,
+  "size": "5x4",
+  "area": 20,
+  "exhibitor": "Bharat Sofa",
+  "sector": "furniture",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1701",
+  "numbers": [
+   "1701"
+  ],
+  "hall": 17,
+  "x": 138.11,
+  "y": 101.85,
+  "w": 7.97,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1702",
+  "numbers": [
+   "1702"
+  ],
+  "hall": 17,
+  "x": 133.14,
+  "y": 101.85,
+  "w": 4.94,
+  "h": 2.96,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1703",
+  "numbers": [
+   "1703"
+  ],
+  "hall": 17,
+  "x": 127.14,
+  "y": 101.85,
+  "w": 5.93,
+  "h": 2.96,
+  "size": "6x3",
+  "area": 18,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1704",
+  "numbers": [
+   "1704"
+  ],
+  "hall": 17,
+  "x": 122.13,
+  "y": 101.85,
+  "w": 4.94,
+  "h": 2.96,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1705",
+  "numbers": [
+   "1705"
+  ],
+  "hall": 17,
+  "x": 116.13,
+  "y": 101.85,
+  "w": 5.93,
+  "h": 2.96,
+  "size": "6x3",
+  "area": 18,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1706",
+  "numbers": [
+   "1706"
+  ],
+  "hall": 17,
+  "x": 108.13,
+  "y": 101.85,
+  "w": 7.94,
+  "h": 2.96,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1707",
+  "numbers": [
+   "1707"
+  ],
+  "hall": 17,
+  "x": 92.11,
+  "y": 101.85,
+  "w": 9.95,
+  "h": 2.96,
+  "size": "10x3",
+  "area": 29,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1708",
+  "numbers": [
+   "1708"
+  ],
+  "hall": 17,
+  "x": 92.11,
+  "y": 88.86,
+  "w": 2.96,
+  "h": 8.93,
+  "size": "9x3",
+  "area": 26,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1709",
+  "numbers": [
+   "1709"
+  ],
+  "hall": 17,
+  "x": 92.11,
+  "y": 77.86,
+  "w": 2.96,
+  "h": 7.94,
+  "size": "8x3",
+  "area": 24,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1710",
+  "numbers": [
+   "1710"
+  ],
+  "hall": 17,
+  "x": 95.11,
+  "y": 74.86,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1711",
+  "numbers": [
+   "1711"
+  ],
+  "hall": 17,
+  "x": 98.14,
+  "y": 74.86,
+  "w": 3.92,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1712",
+  "numbers": [
+   "1712"
+  ],
+  "hall": 17,
+  "x": 107.14,
+  "y": 74.86,
+  "w": 3.92,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1713",
+  "numbers": [
+   "1713"
+  ],
+  "hall": 17,
+  "x": 111.12,
+  "y": 74.86,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1714",
+  "numbers": [
+   "1714"
+  ],
+  "hall": 17,
+  "x": 116.13,
+  "y": 74.86,
+  "w": 3.92,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1715",
+  "numbers": [
+   "1715"
+  ],
+  "hall": 17,
+  "x": 120.12,
+  "y": 74.86,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "MT@T",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1716",
+  "numbers": [
+   "1716"
+  ],
+  "hall": 17,
+  "x": 123.12,
+  "y": 74.86,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1717",
+  "numbers": [
+   "1717"
+  ],
+  "hall": 17,
+  "x": 129.12,
+  "y": 82.87,
+  "w": 6.95,
+  "h": 2.93,
+  "size": "7x3",
+  "area": 20,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1718",
+  "numbers": [
+   "1718"
+  ],
+  "hall": 17,
+  "x": 136.1,
+  "y": 82.8,
+  "w": 10.0,
+  "h": 3.0,
+  "size": "10x3",
+  "area": 30,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1719",
+  "numbers": [
+   "1719"
+  ],
+  "hall": 17,
+  "x": 132.12,
+  "y": 88.86,
+  "w": 7.97,
+  "h": 8.93,
+  "size": "9x8",
+  "area": 71,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1720",
+  "numbers": [
+   "1720"
+  ],
+  "hall": 17,
+  "x": 121.11,
+  "y": 92.85,
+  "w": 7.97,
+  "h": 4.94,
+  "size": "8x5",
+  "area": 39,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1721",
+  "numbers": [
+   "1721"
+  ],
+  "hall": 17,
+  "x": 107.14,
+  "y": 92.85,
+  "w": 10.94,
+  "h": 4.94,
+  "size": "11x5",
+  "area": 54,
+  "exhibitor": "North Pole Ind",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1722",
+  "numbers": [
+   "1722"
+  ],
+  "hall": 17,
+  "x": 98.11,
+  "y": 92.85,
+  "w": 5.96,
+  "h": 4.94,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1723",
+  "numbers": [
+   "1723"
+  ],
+  "hall": 17,
+  "x": 98.11,
+  "y": 88.86,
+  "w": 2.96,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1724",
+  "numbers": [
+   "1724"
+  ],
+  "hall": 17,
+  "x": 101.14,
+  "y": 88.86,
+  "w": 2.93,
+  "h": 3.95,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1725",
+  "numbers": [
+   "1725"
+  ],
+  "hall": 17,
+  "x": 107.14,
+  "y": 88.86,
+  "w": 10.94,
+  "h": 3.95,
+  "size": "11x4",
+  "area": 43,
+  "exhibitor": "North Pole Ind",
+  "sector": "cooling",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1726",
+  "numbers": [
+   "1726"
+  ],
+  "hall": 17,
+  "x": 121.11,
+  "y": 88.86,
+  "w": 7.97,
+  "h": 3.95,
+  "size": "8x4",
+  "area": 32,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1727",
+  "numbers": [
+   "1727"
+  ],
+  "hall": 17,
+  "x": 121.11,
+  "y": 80.86,
+  "w": 4.97,
+  "h": 4.94,
+  "size": "5x5",
+  "area": 25,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1728",
+  "numbers": [
+   "1728"
+  ],
+  "hall": 17,
+  "x": 115.15,
+  "y": 80.86,
+  "w": 2.93,
+  "h": 4.94,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1729",
+  "numbers": [
+   "1729"
+  ],
+  "hall": 17,
+  "x": 111.12,
+  "y": 82.87,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1730",
+  "numbers": [
+   "1730"
+  ],
+  "hall": 17,
+  "x": 107.14,
+  "y": 82.87,
+  "w": 3.92,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 11,
+  "exhibitor": "Skynex",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1731",
+  "numbers": [
+   "1731"
+  ],
+  "hall": 17,
+  "x": 101.14,
+  "y": 82.87,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1732",
+  "numbers": [
+   "1732"
+  ],
+  "hall": 17,
+  "x": 98.11,
+  "y": 82.87,
+  "w": 2.96,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1733",
+  "numbers": [
+   "1733"
+  ],
+  "hall": 17,
+  "x": 98.11,
+  "y": 80.86,
+  "w": 5.96,
+  "h": 1.94,
+  "size": "6x2",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1734",
+  "numbers": [
+   "1734"
+  ],
+  "hall": 17,
+  "x": 107.14,
+  "y": 80.86,
+  "w": 7.94,
+  "h": 1.94,
+  "size": "8x2",
+  "area": 15,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1751",
+  "numbers": [
+   "1751"
+  ],
+  "hall": 17,
+  "x": 83.11,
+  "y": 101.85,
+  "w": 5.96,
+  "h": 2.96,
+  "size": "6x3",
+  "area": 18,
+  "exhibitor": "Dealbana",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1752",
+  "numbers": [
+   "1752"
+  ],
+  "hall": 17,
+  "x": 76.13,
+  "y": 101.85,
+  "w": 4.94,
+  "h": 2.96,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "Dealbana",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1753",
+  "numbers": [
+   "1753"
+  ],
+  "hall": 17,
+  "x": 72.11,
+  "y": 101.85,
+  "w": 3.95,
+  "h": 2.96,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1754",
+  "numbers": [
+   "1754"
+  ],
+  "hall": 17,
+  "x": 67.13,
+  "y": 101.85,
+  "w": 4.94,
+  "h": 2.96,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1755",
+  "numbers": [
+   "1755"
+  ],
+  "hall": 17,
+  "x": 64.13,
+  "y": 101.85,
+  "w": 2.93,
+  "h": 2.96,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1756",
+  "numbers": [
+   "1756"
+  ],
+  "hall": 17,
+  "x": 60.11,
+  "y": 101.85,
+  "w": 3.95,
+  "h": 2.96,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1757",
+  "numbers": [
+   "1757"
+  ],
+  "hall": 17,
+  "x": 55.14,
+  "y": 101.85,
+  "w": 4.94,
+  "h": 2.96,
+  "size": "5x3",
+  "area": 15,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1758",
+  "numbers": [
+   "1758"
+  ],
+  "hall": 17,
+  "x": 41.1,
+  "y": 101.9,
+  "w": 9.0,
+  "h": 3.0,
+  "size": "9x3",
+  "area": 27,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1759",
+  "numbers": [
+   "1759"
+  ],
+  "hall": 17,
+  "x": 44.13,
+  "y": 88.86,
+  "w": 4.94,
+  "h": 8.93,
+  "size": "9x5",
+  "area": 44,
+  "exhibitor": "SME",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1760",
+  "numbers": [
+   "1760"
+  ],
+  "hall": 17,
+  "x": 49.14,
+  "y": 88.86,
+  "w": 5.93,
+  "h": 8.93,
+  "size": "9x6",
+  "area": 53,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1761",
+  "numbers": [
+   "1761"
+  ],
+  "hall": 17,
+  "x": 58.14,
+  "y": 88.86,
+  "w": 6.95,
+  "h": 8.93,
+  "size": "9x7",
+  "area": 62,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1762",
+  "numbers": [
+   "1762"
+  ],
+  "hall": 17,
+  "x": 65.12,
+  "y": 88.86,
+  "w": 7.94,
+  "h": 8.93,
+  "size": "9x8",
+  "area": 71,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1763",
+  "numbers": [
+   "1763"
+  ],
+  "hall": 17,
+  "x": 76.13,
+  "y": 88.86,
+  "w": 10.94,
+  "h": 8.93,
+  "size": "11x9",
+  "area": 98,
+  "exhibitor": "Shyam",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1764",
+  "numbers": [
+   "1764"
+  ],
+  "hall": 17,
+  "x": 76.13,
+  "y": 80.86,
+  "w": 10.94,
+  "h": 4.94,
+  "size": "11x5",
+  "area": 54,
+  "exhibitor": "Tiwari Sales",
+  "sector": "events-services",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1765",
+  "numbers": [
+   "1765"
+  ],
+  "hall": 17,
+  "x": 65.12,
+  "y": 80.86,
+  "w": 7.94,
+  "h": 4.94,
+  "size": "8x5",
+  "area": 39,
+  "exhibitor": "STE",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1766",
+  "numbers": [
+   "1766"
+  ],
+  "hall": 17,
+  "x": 58.14,
+  "y": 80.86,
+  "w": 6.95,
+  "h": 4.94,
+  "size": "7x5",
+  "area": 34,
+  "exhibitor": "STE",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1767",
+  "numbers": [
+   "1767"
+  ],
+  "hall": 17,
+  "x": 49.14,
+  "y": 80.86,
+  "w": 5.93,
+  "h": 4.94,
+  "size": "6x5",
+  "area": 29,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1768",
+  "numbers": [
+   "1768"
+  ],
+  "hall": 17,
+  "x": 44.13,
+  "y": 80.86,
+  "w": 4.94,
+  "h": 4.94,
+  "size": "5x5",
+  "area": 24,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1769",
+  "numbers": [
+   "1769"
+  ],
+  "hall": 17,
+  "x": 41.13,
+  "y": 74.86,
+  "w": 8.93,
+  "h": 2.93,
+  "size": "9x3",
+  "area": 26,
+  "exhibitor": "Elvish",
+  "sector": "general",
+  "status": "booked",
+  "premium": false,
+  "highlight": false
+ },
+ {
+  "id": "1770",
+  "numbers": [
+   "1770"
+  ],
+  "hall": 17,
+  "x": 55.14,
+  "y": 74.86,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1771",
+  "numbers": [
+   "1771"
+  ],
+  "hall": 17,
+  "x": 60.11,
+  "y": 74.86,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1772",
+  "numbers": [
+   "1772"
+  ],
+  "hall": 17,
+  "x": 64.13,
+  "y": 74.86,
+  "w": 2.93,
+  "h": 2.93,
+  "size": "3x3",
+  "area": 9,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1773",
+  "numbers": [
+   "1773"
+  ],
+  "hall": 17,
+  "x": 67.13,
+  "y": 74.86,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1774",
+  "numbers": [
+   "1774"
+  ],
+  "hall": 17,
+  "x": 72.11,
+  "y": 74.86,
+  "w": 3.95,
+  "h": 2.93,
+  "size": "4x3",
+  "area": 12,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1775",
+  "numbers": [
+   "1775"
+  ],
+  "hall": 17,
+  "x": 76.13,
+  "y": 74.86,
+  "w": 4.94,
+  "h": 2.93,
+  "size": "5x3",
+  "area": 14,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ },
+ {
+  "id": "1776",
+  "numbers": [
+   "1776"
+  ],
+  "hall": 17,
+  "x": 83.11,
+  "y": 74.86,
+  "w": 5.96,
+  "h": 2.93,
+  "size": "6x3",
+  "area": 17,
+  "exhibitor": "",
+  "sector": null,
+  "status": "available",
+  "premium": false,
+  "highlight": true
+ }
+]
