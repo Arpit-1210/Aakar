@@ -29,7 +29,8 @@ export interface BoothInfo {
   front: Side;
   wallH: number;
   frontMid: { x: number; y: number; len: number };
-  color: string; // brand / sector colour
+  color: string; // brand colour, unique against neighbours
+  tower?: { x: number; y: number; h: number; size: number };
 }
 
 export interface ExpoBuild {
@@ -50,7 +51,17 @@ export interface ExpoBuild {
   greens: Inst[];
   lamps: Inst[];
   goods: Inst[];
+  platforms: Inst[];
+  trims: Inst[];
+  towers: Inst[];
 }
+
+// Strong, clearly different brand colours. Neighbouring stands never share one.
+const BRANDS = [
+  "#c8102e", "#0057b8", "#00843d", "#ff8200", "#6d2077", "#00a3ad", "#ffb81c", "#d50078",
+  "#3a5dae", "#7a9a01", "#9b2335", "#008c95", "#e35205", "#4b306a", "#1c7c54", "#b5862b",
+  "#005eb8", "#a4123f", "#2d6e7e", "#f4a300",
+];
 
 const CARPETS = ["#3c4048", "#34466b", "#5b3a3f", "#2f4f45", "#4a4a50", "#29384f", "#6a5a48"];
 const GOODS = ["#d9cbb3", "#8e9aa8", "#b8b0a3", "#e6e1d8", "#9b8b78"];
@@ -99,8 +110,10 @@ export function buildExpo(stalls: Stall[], ix: ExpoIndex, g: Grid): ExpoBuild {
   const out: ExpoBuild = {
     booths: [], carpets: [], panels: [], graphics: [], posts: [], fascia: [], headers: [], counters: [], seats: [],
     tables: [], plinths: [], tape: [], tentPosts: [], tentRoofs: [], greens: [], lamps: [], goods: [],
+    platforms: [], trims: [], towers: [],
   };
   const SIDES: Side[] = ["n", "s", "w", "e"];
+  const brandOf = assignBrands(stalls, ix);
 
   for (const s of stalls) {
     const r = hash(s.id);
@@ -121,8 +134,10 @@ export function buildExpo(stalls: Stall[], ix: ExpoIndex, g: Grid): ExpoBuild {
 
     const wallH = kind === "raw" ? 3.6 : 2.5;
     const fg = sideGeom(s, front);
-    const brand = kind === "raw" ? mix(secColor, "#1d1f27", 0.25) : secColor;
-    out.booths.push({ id: s.id, kind, open, front, wallH, frontMid: { x: fg.x, y: fg.y, len: fg.len }, color: brand });
+    void secColor;
+    const brand = brandOf.get(s.id) ?? BRANDS[0];
+    const booth: BoothInfo = { id: s.id, kind, open, front, wallH, frontMid: { x: fg.x, y: fg.y, len: fg.len }, color: brand };
+    out.booths.push(booth);
 
     const cx = s.x + s.w / 2;
     const cy = s.y + s.h / 2;
@@ -138,9 +153,12 @@ export function buildExpo(stalls: Stall[], ix: ExpoIndex, g: Grid): ExpoBuild {
       continue;
     }
 
-    // carpet
-    const carpet = kind === "raw" || kind === "tent" ? mix(secColor, "#202024", 0.7) : CARPETS[Math.floor(r * CARPETS.length)];
-    out.carpets.push({ x: cx, y: cy, z: 0.02, sx: s.w - 0.04, sy: 0.04, sz: s.h - 0.04, rot: 0, color: carpet });
+    // raised booth floor with a light edge, inset so a strip of hall floor shows between neighbours
+    const g0 = 0.14;
+    out.trims.push({ x: cx, y: cy, z: 0.04, sx: s.w - g0 * 2, sy: 0.08, sz: s.h - g0 * 2, rot: 0, color: "#ecebe6" });
+    const carpet = mix(brand, "#16171b", kind === "shell" ? 0.45 : 0.55);
+    out.platforms.push({ x: cx, y: cy, z: 0.09, sx: s.w - g0 * 2 - 0.12, sy: 0.04, sz: s.h - g0 * 2 - 0.12, rot: 0, color: carpet });
+    void CARPETS;
 
     // walls on closed sides
     const closed = SIDES.filter((sd) => !open.includes(sd));
@@ -154,13 +172,13 @@ export function buildExpo(stalls: Stall[], ix: ExpoIndex, g: Grid): ExpoBuild {
         const py = sg.y - sg.ny * inset;
         out.panels.push({
           x: px, y: py, z: wallH / 2, sx: sg.len - 0.02, sy: wallH, sz: 0.06, rot: sg.rot,
-          color: kind === "raw" ? mix(brand, "#ffffff", 0.82) : "#f3f2ee",
+          color: kind === "raw" ? brand : "#f3f2ee",
         });
         if (sd === back) {
           const gw = Math.min(sg.len * 0.8, kind === "raw" ? 9 : 2.6);
           out.graphics.push({
             x: px - sg.nx * 0.05, y: py - sg.ny * 0.05, z: kind === "raw" ? 1.9 : 1.55, sx: gw, sy: kind === "raw" ? 2.4 : 1.3, sz: 0.02, rot: sg.rot,
-            color: brand,
+            color: kind === "raw" ? "#f7f6f2" : mix(brand, "#ffffff", 0.15),
           });
         }
         if (kind === "shell") {
@@ -179,7 +197,7 @@ export function buildExpo(stalls: Stall[], ix: ExpoIndex, g: Grid): ExpoBuild {
     if (kind === "shell") {
       for (const sd of open) {
         const sg = sideGeom(s, sd);
-        out.fascia.push({ x: sg.x - sg.nx * 0.03, y: sg.y - sg.ny * 0.03, z: wallH - 0.15, sx: sg.len, sy: 0.32, sz: 0.04, rot: sg.rot, color: "#fbfbf8" });
+        out.fascia.push({ x: sg.x - sg.nx * 0.03, y: sg.y - sg.ny * 0.03, z: wallH - 0.15, sx: sg.len, sy: 0.32, sz: 0.04, rot: sg.rot, color: brand });
         // corner posts on the open side
         for (const t of [-sg.len / 2, sg.len / 2]) {
           out.posts.push({ x: sg.x - sg.nx * 0.03 + (sg.rot ? 0 : t), y: sg.y - sg.ny * 0.03 + (sg.rot ? t : 0), z: wallH / 2, sx: 0.05, sy: wallH, sz: 0.05, rot: 0, color: "#c9ccd1" });
@@ -187,7 +205,16 @@ export function buildExpo(stalls: Stall[], ix: ExpoIndex, g: Grid): ExpoBuild {
       }
     } else if (kind === "raw") {
       const len = Math.min(fg.len * 0.6, 8);
-      out.headers.push({ x: fg.x - fg.nx * 1.2, y: fg.y - fg.ny * 1.2, z: 4.6, sx: len, sy: 1.0, sz: 0.25, rot: fg.rot, color: mix(brand, "#111318", 0.35) });
+      out.headers.push({ x: fg.x - fg.nx * 1.2, y: fg.y - fg.ny * 1.2, z: 4.6, sx: len, sy: 1.0, sz: 0.25, rot: fg.rot, color: brand });
+      // island and peninsula stands get a branded tower so they read as one stand from anywhere
+      if (open.length >= 3) {
+        const size = Math.min(2.2, Math.min(s.w, s.h) * 0.22);
+        const tx = cx - fg.nx * 0 + (-fg.nx) * Math.min(s.w, s.h) * 0.18;
+        const ty = cy + (-fg.ny) * Math.min(s.w, s.h) * 0.18;
+        booth.tower = { x: tx, y: ty, h: 5.4, size };
+        out.towers.push({ x: tx, y: ty, z: 2.7, sx: size, sy: 5.4, sz: size, rot: 0, color: brand });
+        out.trims.push({ x: tx, y: ty, z: 5.45, sx: size + 0.1, sy: 0.1, sz: size + 0.1, rot: 0, color: "#ffffff" });
+      }
       out.posts.push(
         { x: fg.x - fg.nx * 1.2 + (fg.rot ? 0 : -len / 2 + 0.2), y: fg.y - fg.ny * 1.2 + (fg.rot ? -len / 2 + 0.2 : 0), z: 2.05, sx: 0.12, sy: 4.1, sz: 0.12, rot: 0, color: "#9aa0a8" },
         { x: fg.x - fg.nx * 1.2 + (fg.rot ? 0 : len / 2 - 0.2), y: fg.y - fg.ny * 1.2 + (fg.rot ? len / 2 - 0.2 : 0), z: 2.05, sx: 0.12, sy: 4.1, sz: 0.12, rot: 0, color: "#9aa0a8" },
@@ -273,9 +300,47 @@ export function buildExpo(stalls: Stall[], ix: ExpoIndex, g: Grid): ExpoBuild {
         }
       }
       // brand sign at the tent's front
-      out.headers.push({ x: fg.x - fg.nx * 0.5, y: fg.y - fg.ny * 0.5, z: 3.4, sx: Math.min(fg.len * 0.5, 5), sy: 0.7, sz: 0.12, rot: fg.rot, color: mix(brand, "#111318", 0.3) });
+      out.headers.push({ x: fg.x - fg.nx * 0.5, y: fg.y - fg.ny * 0.5, z: 3.4, sx: Math.min(fg.len * 0.5, 5), sy: 0.7, sz: 0.12, rot: fg.rot, color: brand });
+      // coloured valance along both eaves
+      const vx = alongX ? lengthT : span;
+      const vy = alongX ? span : lengthT;
+      if (alongX) {
+        out.headers.push({ x: cx, y: cy - hy, z: eave - 0.15, sx: vx, sy: 0.32, sz: 0.04, rot: 0, color: brand });
+        out.headers.push({ x: cx, y: cy + hy, z: eave - 0.15, sx: vx, sy: 0.32, sz: 0.04, rot: 0, color: brand });
+      } else {
+        out.headers.push({ x: cx - hx, y: cy, z: eave - 0.15, sx: 0.04, sy: 0.32, sz: vy, rot: 0, color: brand });
+        out.headers.push({ x: cx + hx, y: cy, z: eave - 0.15, sx: 0.04, sy: 0.32, sz: vy, rot: 0, color: brand });
+      }
     }
   }
+  return out;
+}
+
+/** One brand colour per exhibitor; touching stands of different exhibitors always get different colours. */
+function assignBrands(stalls: Stall[], ix: ExpoIndex) {
+  const key = (s: Stall) => ix.exOf(s)?.id ?? `stall-${s.id}`;
+  const groups = new Map<string, Stall[]>();
+  for (const s of stalls) {
+    if (s.status === "available") continue;
+    const k = key(s);
+    (groups.get(k) ?? groups.set(k, []).get(k)!).push(s);
+  }
+  const touch = (a: Stall, b: Stall) =>
+    a.x - 2.5 < b.x + b.w && b.x - 2.5 < a.x + a.w && a.y - 2.5 < b.y + b.h && b.y - 2.5 < a.y + a.h;
+  const keys = [...groups.keys()].sort((a, b) => hash(a) - hash(b));
+  const color = new Map<string, number>();
+  for (const k of keys) {
+    const mine = groups.get(k)!;
+    const used = new Set<number>();
+    for (const [ok, ci] of color) {
+      if (groups.get(ok)!.some((o) => mine.some((m) => touch(m, o)))) used.add(ci);
+    }
+    let ci = Math.floor(hash(k) * BRANDS.length);
+    for (let t = 0; t < BRANDS.length && used.has(ci); t++) ci = (ci + 7) % BRANDS.length;
+    color.set(k, ci);
+  }
+  const out = new Map<string, string>();
+  for (const s of stalls) if (s.status !== "available") out.set(s.id, BRANDS[color.get(key(s))!]);
   return out;
 }
 

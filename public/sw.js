@@ -1,6 +1,6 @@
 // AAKAR Navigator service worker: keeps the map usable on weak hall Wi-Fi.
 // Pages: network first, cached copy if offline. Static build assets: cache first.
-const VERSION = "aakar-v1";
+const VERSION = "aakar-v2";
 const PAGES = ["/", "/map", "/search", "/sectors", "/exhibitors", "/amenities", "/3d"];
 
 self.addEventListener("install", (e) => {

@@ -1,7 +1,7 @@
 "use client";
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useFrame, type ThreeEvent } from "@react-three/fiber";
-import { Text, Environment, Lightformer } from "@react-three/drei";
+import { Text, Environment, Lightformer, Billboard } from "@react-three/drei";
 import * as THREE from "three";
 import type { ExpoData } from "@/lib/types";
 import type { ExpoIndex } from "@/lib/expo";
@@ -352,10 +352,10 @@ function Fascias({
                 const p = W(mx + nx * 0.005, my + ny * 0.005, b.wallH - 0.15);
                 return (
                   <group key={sd} position={p} rotation-y={SIDE_ROT[sd]}>
-                    <Text font={FONT} position={[len / 2 - 0.12, 0, 0]} fontSize={0.13} color="#8a8f98" anchorX="right" anchorY="middle">
+                    <Text font={FONT} position={[len / 2 - 0.12, 0, 0]} fontSize={0.13} color="#ffffffcc" anchorX="right" anchorY="middle">
                       {s.numbers[0]}
                     </Text>
-                    <Text font={FONT} position={[0, 0, 0]} fontSize={0.17} maxWidth={len - 0.9} color="#14182b" anchorX="center" anchorY="middle" textAlign="center" whiteSpace="nowrap" clipRect={[-(len - 0.9) / 2, -0.2, (len - 0.9) / 2, 0.2]}>
+                    <Text font={FONT} position={[0, 0, 0]} fontSize={0.17} maxWidth={len - 0.9} color="#ffffff" anchorX="center" anchorY="middle" textAlign="center" whiteSpace="nowrap" clipRect={[-(len - 0.9) / 2, -0.2, (len - 0.9) / 2, 0.2]}>
                       {name || `STALL ${s.numbers[0]}`}
                     </Text>
                   </group>
@@ -386,7 +386,72 @@ function Fascias({
                 </group>
               );
             })}
+            {b.tower &&
+              (["s", "n", "e", "w"] as Side[]).map((sd) => {
+                const [nx, ny] = SIDE_N[sd];
+                const tw = b.tower!;
+                return (
+                  <Text
+                    key={sd}
+                    font={FONT}
+                    position={W(tw.x + nx * (tw.size / 2 + 0.01), tw.y + ny * (tw.size / 2 + 0.01), tw.h - 0.9)}
+                    rotation-y={SIDE_ROT[sd]}
+                    fontSize={Math.min(0.42, tw.size / 5)}
+                    maxWidth={tw.size - 0.15}
+                    color="#ffffff"
+                    anchorX="center"
+                    anchorY="middle"
+                    textAlign="center"
+                  >
+                    {name || s.numbers[0]}
+                  </Text>
+                );
+              })}
           </group>
+        );
+      })}
+    </group>
+  );
+}
+
+/** Floating stall tags seen from above in fly mode, so every stand can be told apart. */
+function FlyTags({ data, ix, booths, focus }: { data: ExpoData; ix: ExpoIndex; booths: BoothInfo[]; focus: React.MutableRefObject<THREE.Vector3> }) {
+  const [ids, setIds] = useState<string[]>([]);
+  const byId = useMemo(() => new Map(booths.map((b) => [b.id, b])), [booths]);
+  const t = useRef(10);
+  useFrame((_, dt) => {
+    t.current += dt;
+    if (t.current < 0.5) return;
+    t.current = 0;
+    const f = focus.current;
+    const near = data.stalls
+      .map((s) => ({ id: s.id, d: Math.hypot(s.x + s.w / 2 - CX - f.x, s.y + s.h / 2 - CZ - f.z) }))
+      .filter((x) => x.d < 80)
+      .sort((a, b) => a.d - b.d)
+      .slice(0, 110)
+      .map((x) => x.id);
+    setIds((prev) => (prev.join() === near.join() ? prev : near));
+  });
+  return (
+    <group>
+      {ids.map((id) => {
+        const s = ix.stallById.get(id);
+        const b = byId.get(id);
+        if (!s || !b) return null;
+        const ex = ix.exOf(s);
+        const label = ex ? ex.name : "Available";
+        const short = label.length > 18 ? label.slice(0, 17) + "…" : label;
+        const h = b.kind === "raw" ? (b.tower ? 7.2 : 6) : b.kind === "tent" ? 5.4 : 3.6;
+        const big = Math.min(1, Math.max(0.55, Math.sqrt(s.area) / 9));
+        return (
+          <Billboard key={id} position={W(s.x + s.w / 2, s.y + s.h / 2, h)}>
+            <Text font={FONT} fontSize={0.95 * big} color="#ffffff" outlineWidth={0.1 * big} outlineColor={b.kind === "open" ? "#8a6d00" : b.color} anchorX="center" anchorY="bottom">
+              {s.numbers[0]}
+            </Text>
+            <Text font={FONT} position={[0, -0.08, 0]} fontSize={0.6 * big} color="#14182b" outlineWidth={0.05 * big} outlineColor="#ffffff" anchorX="center" anchorY="top">
+              {short}
+            </Text>
+          </Billboard>
         );
       })}
     </group>
@@ -438,7 +503,9 @@ export function ExpoScene({
       </Environment>
       <HallShell walk={walk} />
       <Facilities />
-      <Instances items={build.carpets} material={MAT.carpet} castShadow={false} />
+      <Instances items={build.trims} material={MAT.panel} castShadow={false} />
+      <Instances items={build.platforms} material={MAT.carpet} castShadow={false} />
+      <Instances items={build.towers} material={MAT.gloss} />
       <Instances items={build.tape} material={MAT.tape} castShadow={false} receiveShadow={false} />
       <Instances items={build.panels} material={MAT.panel} />
       <Instances items={build.graphics} material={MAT.print} castShadow={false} />
@@ -456,6 +523,7 @@ export function ExpoScene({
       <Instances items={build.tentRoofs} geometry={GABLE} material={MAT.fabric} />
       <Visitors count={walk ? 320 : 260} />
       <Fascias booths={build.booths} data={data} ix={ix} focus={focus} />
+      {!walk && <FlyTags data={data} ix={ix} booths={build.booths} focus={focus} />}
       <instancedMesh ref={pickRef} args={[BOX, MAT.pick, data.stalls.length]} onClick={click} />
       {sel && (
         <group position={W(sel.x + sel.w / 2, sel.y + sel.h / 2, 0.05)}>
