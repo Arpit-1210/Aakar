@@ -1,33 +1,35 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #f3efe6;
-  --color-paper-2: #e9e3d6;
-  --color-card: #fffdf8;
-  --color-ink: #17152b;
-  --color-ink-2: #3b3854;
-  --color-mute: #6f6b84;
-  --color-line: #d8d1c1;
-  --color-sign: #ffd60a;
-  --color-sign-deep: #e8b800;
-  --color-rose: #d6246e;
-  --color-teal: #0e9aa7;
-  --color-route: #d6246e;
+  --color-paper: #f6f5f2;
+  --color-paper-2: #edece8;
+  --color-card: #ffffff;
+  --color-ink: #14182b;
+  --color-ink-2: #3d4252;
+  --color-mute: #656b7a;
+  --color-line: #e2e1dc;
+  --color-sign: #fbe6ec;
+  --color-sign-deep: #f6d2dc;
+  --color-rose: #b4234b;
+  --color-accent: #b4234b;
+  --color-accent-dark: #8f1a3a;
+  --color-teal: #0f7b83;
+  --color-route: #b4234b;
 
-  --font-display: "Archivo Variable", "Archivo", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Instrument Sans Variable", "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Figtree Variable", "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Figtree Variable", "Figtree", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
 
-  --radius-sign: 0.35rem;
-  --shadow-sign: 0 1px 0 rgba(23, 21, 43, 0.08), 0 6px 20px -10px rgba(23, 21, 43, 0.35);
+  --radius-sign: 12px;
+  --shadow-sign: 0 1px 2px rgba(20, 24, 43, 0.04), 0 10px 30px -16px rgba(20, 24, 43, 0.18);
 
-  --animate-rise: rise 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-rise: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   --animate-pulse-ring: pulse-ring 1.8s ease-out infinite;
   --animate-dash: dash 1.2s linear infinite;
 }
 
 @keyframes rise {
-  from { opacity: 0; transform: translateY(14px); }
+  from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: none; }
 }
 @keyframes pulse-ring {
@@ -44,44 +46,37 @@
     background-color: var(--color-paper);
     color: var(--color-ink);
     font-family: var(--font-sans);
-    font-feature-settings: "ss01", "cv11";
-    background-image:
-      linear-gradient(rgba(23, 21, 43, 0.045) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(23, 21, 43, 0.045) 1px, transparent 1px);
-    background-size: 28px 28px;
+    font-feature-settings: "tnum" 0;
   }
-  ::selection { background: var(--color-sign); color: var(--color-ink); }
+  ::selection { background: var(--color-sign-deep); color: var(--color-ink); }
+  h1, h2, h3 { text-wrap: balance; }
 }
 
 @layer components {
   .display {
     font-family: var(--font-display);
-    font-stretch: 125%;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 0.95;
+    font-weight: 750;
+    letter-spacing: -0.028em;
+    line-height: 1.04;
   }
   .display-narrow {
     font-family: var(--font-display);
-    font-stretch: 75%;
     font-weight: 700;
-    letter-spacing: 0.01em;
+    letter-spacing: -0.015em;
   }
   .eyebrow {
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 600;
     color: var(--color-mute);
   }
   .stallno {
-    font-family: var(--font-mono);
+    font-feature-settings: "tnum" 1;
     font-weight: 700;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
   }
   .sign {
     background: var(--color-card);
-    border: 1.5px solid var(--color-ink);
+    border: 1px solid var(--color-line);
     border-radius: var(--radius-sign);
     box-shadow: var(--shadow-sign);
   }
@@ -90,45 +85,46 @@
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    border-radius: var(--radius-sign);
+    border-radius: 10px;
     font-weight: 600;
-    padding: 0.7rem 1rem;
-    transition: transform 0.12s ease, background-color 0.15s ease, box-shadow 0.15s ease;
-    border: 1.5px solid var(--color-ink);
+    padding: 0.7rem 1.05rem;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    border: 1px solid transparent;
     line-height: 1;
     white-space: nowrap;
   }
   .btn:active { transform: translateY(1px); }
-  .btn-sign { background: var(--color-sign); color: var(--color-ink); box-shadow: 3px 3px 0 var(--color-ink); }
-  .btn-sign:hover { background: var(--color-sign-deep); }
-  .btn-ink { background: var(--color-ink); color: var(--color-paper); }
-  .btn-ink:hover { background: var(--color-ink-2); }
-  .btn-ghost { background: var(--color-card); color: var(--color-ink); }
-  .btn-ghost:hover { background: var(--color-paper-2); }
+  .btn:disabled { opacity: 0.55; }
+  .btn-sign { background: var(--color-accent); color: #fff; }
+  .btn-sign:hover { background: var(--color-accent-dark); }
+  .btn-ink { background: var(--color-ink); color: #fff; }
+  .btn-ink:hover { background: #262b40; }
+  .btn-ghost { background: var(--color-card); color: var(--color-ink); border-color: var(--color-line); }
+  .btn-ghost:hover { background: var(--color-paper); }
   .chip {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
     border-radius: 999px;
-    padding: 0.35rem 0.75rem;
-    font-size: 0.8rem;
+    padding: 0.38rem 0.8rem;
+    font-size: 0.82rem;
     font-weight: 600;
-    border: 1.5px solid var(--color-ink);
+    border: 1px solid var(--color-line);
     background: var(--color-card);
+    color: var(--color-ink-2);
     white-space: nowrap;
   }
+  .chip:hover { border-color: #cfcdc6; }
   .field {
     width: 100%;
-    border: 1.5px solid var(--color-ink);
-    border-radius: var(--radius-sign);
+    border: 1px solid var(--color-line);
+    border-radius: 10px;
     background: var(--color-card);
     padding: 0.6rem 0.75rem;
     outline: none;
   }
-  .field:focus { box-shadow: 0 0 0 3px var(--color-sign); }
-  .hazard {
-    background-image: repeating-linear-gradient(-45deg, var(--color-ink) 0 10px, var(--color-sign) 10px 20px);
-  }
+  .field:focus { border-color: var(--color-accent); box-shadow: 0 0 0 3px rgba(180, 35, 75, 0.12); }
+  .hazard { background: var(--color-sign); }
   .no-scrollbar { scrollbar-width: none; }
   .no-scrollbar::-webkit-scrollbar { display: none; }
 }

@@ -32,7 +32,7 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
     <div className="mx-auto max-w-3xl px-4 py-8">
       <Link href="/sectors" className="eyebrow hover:underline">← All sectors</Link>
       <div className="mt-3 flex items-center gap-3">
-        <span className="h-10 w-3 rounded-sm border border-ink" style={{ background: sector.color }} />
+        <span className="h-10 w-3 rounded-sm border border-line" style={{ background: sector.color }} />
         <h1 className="display text-4xl">{sector.name}</h1>
       </div>
       <p className="mt-2 text-ink-2">{exs.length} exhibitors in Halls {halls.join(", ")}</p>
@@ -40,7 +40,7 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
         <MapIcon className="h-4 w-4" /> Show all on the map
       </Link>
       {slug === "general" && (
-        <p className="mt-4 rounded border border-dashed border-ink/40 p-3 text-sm text-mute">
+        <p className="mt-4 rounded border border-dashed border-line/40 p-3 text-sm text-mute">
           These names are printed as short forms on the layout plan, so their sector isn&apos;t known yet. The organiser can set it in the admin panel.
         </p>
       )}

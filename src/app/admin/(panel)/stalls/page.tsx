@@ -52,7 +52,7 @@ export default async function AdminStalls({ searchParams }: { searchParams: Prom
         ))}
       </datalist>
       <div className="sign mt-4 overflow-x-auto">
-        <div className="grid min-w-[760px] grid-cols-[90px_60px_80px_minmax(200px,1fr)_120px_80px_80px] gap-2 border-b-[1.5px] border-ink bg-paper-2 px-3 py-2 text-xs font-bold uppercase">
+        <div className="grid min-w-[760px] grid-cols-[90px_60px_80px_minmax(200px,1fr)_120px_80px_80px] gap-2 border-b border-line bg-paper-2 px-3 py-2 text-xs font-bold uppercase">
           <span>Stall</span><span>Hall</span><span>Size</span><span>Exhibitor</span><span>Status</span><span>Premium</span><span />
         </div>
         <div className="min-w-[760px] divide-y divide-line">

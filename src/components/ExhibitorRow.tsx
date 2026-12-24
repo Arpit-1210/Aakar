@@ -9,7 +9,7 @@ export function ExhibitorRow({ ex, stalls, ix }: { ex: Exhibitor; stalls: Stall[
   return (
     <li className="flex items-center gap-3 px-4 py-3">
       <Link href={first ? `/stall/${encodeURIComponent(first.id)}` : "#"} className="flex min-w-0 flex-1 items-center gap-3">
-        <span className="stallno grid h-11 min-w-14 place-items-center rounded border-[1.5px] border-ink bg-paper-2 px-1.5 text-sm">
+        <span className="stallno grid h-11 min-w-14 place-items-center rounded border border-line bg-paper-2 px-1.5 text-sm">
           {first?.numbers[0] ?? "—"}
         </span>
         <span className="min-w-0">

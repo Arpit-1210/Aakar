@@ -267,7 +267,7 @@ export function MapExplorer({ data }: { data: ExpoData }) {
               <button
                 key={h}
                 onClick={() => setHall(hall === h ? null : h)}
-                className={`rounded border-[1.5px] border-ink px-2 py-0.5 text-xs font-bold ${hall === h ? "bg-sign" : "bg-card"}`}
+                className={`rounded-md border px-2 py-0.5 text-xs font-semibold shadow-sm ${hall === h ? "border-accent bg-accent text-white" : "border-line bg-white text-ink-2"}`}
               >
                 H{h}
               </button>
@@ -291,11 +291,11 @@ export function MapExplorer({ data }: { data: ExpoData }) {
       </div>
 
       {/* legend */}
-      <div className="absolute bottom-3 left-3 z-10 hidden gap-3 rounded border-[1.5px] border-ink bg-card/95 px-3 py-2 text-[11px] font-semibold md:flex">
-        <span className="flex items-center gap-1.5"><span className="h-3 w-3 border border-dashed border-ink" style={{ background: "#fff3a8" }} /> Available</span>
-        <span className="flex items-center gap-1.5"><span className="h-3 w-3 bg-[#5ec4cf] border border-ink" /> Washroom</span>
+      <div className="absolute bottom-3 left-3 z-10 hidden gap-3 rounded border border-line bg-card/95 px-3 py-2 text-[11px] font-semibold md:flex">
+        <span className="flex items-center gap-1.5"><span className="h-3 w-3 border border-dashed border-line" style={{ background: "#fff3a8" }} /> Available</span>
+        <span className="flex items-center gap-1.5"><span className="h-3 w-3 bg-[#5ec4cf] border border-line" /> Washroom</span>
         <span className="flex items-center gap-1.5"><span className="h-3 w-3 bg-[#16a34a]" /> Entry</span>
-        <span className="flex items-center gap-1.5"><span className="h-0 w-0 border-l-[10px] border-t-[10px] border-l-transparent border-t-transparent border-b-[0px] border-r-[10px] border-r-rose" /> Premium</span>
+        <span className="flex items-center gap-1.5"><span className="h-3 w-3 bg-rose [clip-path:polygon(100%_0,100%_100%,0_100%)]" /> Premium</span>
       </div>
 
       {pinMode && (
@@ -317,7 +317,7 @@ export function MapExplorer({ data }: { data: ExpoData }) {
               />
             ) : navigating && route && selR && fromR ? (
               <div>
-                <div className="flex items-center gap-3 border-b-[1.5px] border-ink bg-sign px-4 py-3">
+                <div className="flex items-center gap-3 border-b border-line bg-sign px-4 py-3">
                   <Navigation className="h-5 w-5 shrink-0" />
                   <div className="min-w-0 flex-1">
                     <div className="display text-xl">
@@ -354,7 +354,7 @@ export function MapExplorer({ data }: { data: ExpoData }) {
                     })}
                   </ol>
                 )}
-                <div className="grid grid-cols-2 gap-2 border-t-[1.5px] border-ink p-3">
+                <div className="grid grid-cols-2 gap-2 border-t border-line p-3">
                   <Link
                     className="btn btn-ink"
                     href={`/3d?to=${encodeURIComponent(placeToParam(selected!))}&from=${encodeURIComponent(placeToParam(from))}&walk=1`}
@@ -371,13 +371,13 @@ export function MapExplorer({ data }: { data: ExpoData }) {
                 <div className="flex items-start gap-3 p-4">
                   {selStall ? (
                     <div
-                      className="grid h-14 w-14 shrink-0 place-items-center rounded border-[1.5px] border-ink text-center"
+                      className="grid h-14 w-14 shrink-0 place-items-center rounded border border-line text-center"
                       style={{ background: selStall.status === "available" ? AVAILABLE_COLOR : ix.sectorOf(selStall)?.color ?? "#ddd" }}
                     >
                       <span className="stallno text-sm leading-none text-ink mix-blend-normal">{selStall.numbers[0]}</span>
                     </div>
                   ) : (
-                    <div className="grid h-14 w-14 shrink-0 place-items-center rounded border-[1.5px] border-ink bg-[#5ec4cf]"><MapPin className="h-6 w-6" /></div>
+                    <div className="grid h-14 w-14 shrink-0 place-items-center rounded border border-line bg-[#5ec4cf]"><MapPin className="h-6 w-6" /></div>
                   )}
                   <div className="min-w-0 flex-1">
                     <div className="eyebrow">
@@ -401,7 +401,7 @@ export function MapExplorer({ data }: { data: ExpoData }) {
                   <span className="min-w-0 flex-1 truncate">Start: <b>{fromR?.label}</b></span>
                   <button className="font-bold underline" onClick={() => setPickingStart(true)}>Change</button>
                 </div>
-                <div className="grid grid-cols-3 gap-2 border-t-[1.5px] border-ink p-3">
+                <div className="grid grid-cols-3 gap-2 border-t border-line p-3">
                   <button className="btn btn-sign col-span-3 sm:col-span-1" onClick={startNav}>
                     <Navigation className="h-4 w-4" /> Navigate
                   </button>
@@ -451,7 +451,7 @@ function StartPicker({ onPick, onPin, onClose }: { onPick: (p: Place) => void; o
   const entries = venue.gates.filter((g) => g.kind === "entry");
   return (
     <div>
-      <div className="flex items-center justify-between border-b-[1.5px] border-ink px-4 py-3">
+      <div className="flex items-center justify-between border-b border-line px-4 py-3">
         <div className="display-narrow text-xl">Where are you now?</div>
         <button onClick={onClose} aria-label="Close"><X className="h-5 w-5" /></button>
       </div>
@@ -464,7 +464,7 @@ function StartPicker({ onPick, onPin, onClose }: { onPick: (p: Place) => void; o
           </div>
         </div>
         <div className="eyebrow mt-4 mb-2">Entrances</div>
-        <ul className="divide-y divide-line rounded border-[1.5px] border-ink bg-card">
+        <ul className="divide-y divide-line rounded border border-line bg-card">
           {entries.map((g) => (
             <li key={g.id}>
               <button className="flex w-full items-center gap-2 px-3 py-2 text-left text-sm hover:bg-paper-2" onClick={() => onPick({ type: "gate", id: g.id })}>

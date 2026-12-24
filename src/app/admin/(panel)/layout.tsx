@@ -40,7 +40,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   }
   return (
     <div className="min-h-dvh md:grid md:grid-cols-[230px_1fr]">
-      <aside className="no-print border-b-[1.5px] border-ink bg-ink text-paper md:sticky md:top-0 md:h-dvh md:border-b-0 md:border-r-[1.5px]">
+      <aside className="no-print border-b border-line bg-ink text-paper md:sticky md:top-0 md:h-dvh md:border-b-0 md:border-r">
         <div className="flex items-center justify-between p-4 md:block">
           <Link href="/" className="[&_.eyebrow]:!text-paper/60"><Logo /></Link>
           <div className="eyebrow mt-0 !text-sign md:mt-6">Organiser panel</div>

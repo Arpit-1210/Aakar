@@ -75,7 +75,7 @@ const StallLayer = memo(function StallLayer({
         const matched = !matchIds || matchIds.has(s.id);
         const selected = s.id === selectedId;
         const base = avail ? AVAILABLE_COLOR : sec?.color ?? "#94a3b8";
-        const fill = selected ? "#17152b" : matchIds && matched ? base : avail ? "#fff3a8" : `${base}33`;
+        const fill = selected ? "#b4234b" : matchIds && matched ? base : avail ? "#fff3a8" : `${base}33`;
         const minSide = Math.min(s.w, s.h);
         const numSize = Math.min(1.25, Math.max(0.55, minSide * 0.28));
         const vertical = s.h > s.w * 1.6 && s.w < 4.5;
@@ -92,11 +92,11 @@ const StallLayer = memo(function StallLayer({
               width={s.w}
               height={s.h}
               fill={fill}
-              stroke="#17152b"
+              stroke={selected ? "#8f1a3a" : "#6b7080"}
               strokeWidth={selected ? 0.35 : matchIds && matched ? 0.22 : 0.1}
               strokeDasharray={avail && !selected ? "0.5 0.3" : undefined}
             />
-            {s.premium && !selected && <path d={`M${s.x + s.w - 1.1} ${s.y + s.h} L${s.x + s.w} ${s.y + s.h - 1.1} L${s.x + s.w} ${s.y + s.h} Z`} fill="#d6246e" />}
+            {s.premium && !selected && <path d={`M${s.x + s.w - 1.1} ${s.y + s.h} L${s.x + s.w} ${s.y + s.h - 1.1} L${s.x + s.w} ${s.y + s.h} Z`} fill="#b4234b" />}
             {detail >= 1 && (
               <text
                 x={cx}
@@ -105,7 +105,7 @@ const StallLayer = memo(function StallLayer({
                 textAnchor="middle"
                 dominantBaseline="central"
                 className="stallno"
-                fill={selected ? "#ffd60a" : "#17152b"}
+                fill={selected ? "#ffffff" : "#14182b"}
                 transform={vertical && detail >= 2 && label ? `rotate(-90 ${cx} ${cy}) translate(0 ${-numSize * 0.7})` : undefined}
                 pointerEvents="none"
               >
@@ -119,7 +119,7 @@ const StallLayer = memo(function StallLayer({
                 fontSize={numSize * 0.62}
                 textAnchor="middle"
                 dominantBaseline="central"
-                fill={selected ? "#fffdf8" : "#3b3854"}
+                fill={selected ? "#fbe6ec" : "#3d4252"}
                 fontWeight={600}
                 transform={vertical ? `rotate(-90 ${cx} ${cy}) translate(0 ${numSize * 0.55})` : undefined}
                 pointerEvents="none"
@@ -138,7 +138,7 @@ const StaticLayer = memo(function StaticLayer({ detail }: { detail: 0 | 1 | 2 })
   return (
     <g pointerEvents="none">
       {Object.entries(venue.regions).map(([k, [x0, y0, x1, y1]]) => (
-        <rect key={k} x={x0} y={y0} width={x1 - x0} height={y1 - y0} fill={k === "reg" ? "#dff1e4" : "#fffdf8"} />
+        <rect key={k} x={x0} y={y0} width={x1 - x0} height={y1 - y0} fill={k === "reg" ? "#e3efe6" : "#fbfbf9"} />
       ))}
       <rect x={BX0 - 50} y={BY0 - 50} width={BX1 - BX0 + 100} height={BY1 - BY0 + 100} fill="url(#grid10)" />
       {detail >= 1 && <rect x={BX0} y={BY0} width={BX1 - BX0} height={BY1 - BY0} fill="url(#grid1)" />}
@@ -151,9 +151,9 @@ const StaticLayer = memo(function StaticLayer({ detail }: { detail: 0 | 1 | 2 })
           y={h.label[1]}
           fontSize={3.2}
           textAnchor="middle"
-          className="display"
-          fill="#17152b"
-          opacity={0.18}
+          fontWeight={800}
+          fill="#14182b"
+          opacity={0.14}
         >
           {h.name.toUpperCase()}
         </text>
@@ -165,12 +165,12 @@ const StaticLayer = memo(function StaticLayer({ detail }: { detail: 0 | 1 | 2 })
         SFX · DEMO ALLOWED
       </text>
       {venue.walls.map((w, i) => (
-        <line key={i} x1={w[0]} y1={w[1]} x2={w[2]} y2={w[3]} stroke="#17152b" strokeWidth={0.32} strokeLinecap="round" />
+        <line key={i} x1={w[0]} y1={w[1]} x2={w[2]} y2={w[3]} stroke="#3d4252" strokeWidth={0.26} strokeLinecap="round" />
       ))}
-      <line x1={146.1} y1={167.2} x2={201.6} y2={167.2} stroke="#d6246e" strokeWidth={0.5} strokeDasharray="1 0.6" />
+      <line x1={146.1} y1={167.2} x2={201.6} y2={167.2} stroke="#b4234b" strokeWidth={0.5} strokeDasharray="1 0.6" />
       {venue.gates.map((g) => (
         <g key={g.id}>
-          <rect x={g.x - 1.6} y={g.y - 0.8} width={3.2} height={1.6} rx={0.3} fill={g.kind === "entry" ? "#16a34a" : "#d6246e"} />
+          <rect x={g.x - 1.6} y={g.y - 0.8} width={3.2} height={1.6} rx={0.3} fill={g.kind === "entry" ? "#15803d" : "#b91c1c"} />
           {detail >= 1 && (
             <text x={g.x} y={g.y} fontSize={0.8} textAnchor="middle" dominantBaseline="central" fill="#fff" fontWeight={700}>
               {g.kind === "entry" ? "IN/OUT" : "EXIT"}
@@ -349,7 +349,7 @@ export const VenueMap = forwardRef<MapHandle, Props>(function VenueMap(
   const markerR = Math.max(0.9, 7 / scale);
 
   return (
-    <div ref={wrap} className="relative h-full w-full touch-none select-none overflow-hidden bg-paper-2">
+    <div ref={wrap} className="relative h-full w-full touch-none select-none overflow-hidden bg-[#ecebe7]">
       <svg
         ref={svg}
         className="h-full w-full"
@@ -379,7 +379,7 @@ export const VenueMap = forwardRef<MapHandle, Props>(function VenueMap(
               const big = x1 - x0 > 12;
               return (
                 <g key={a.id} data-amenity={a.id} style={{ cursor: "pointer" }}>
-                  <rect x={x0} y={y0} width={x1 - x0} height={y1 - y0} fill={st.fill} stroke="#17152b" strokeWidth={0.12} />
+                  <rect x={x0} y={y0} width={x1 - x0} height={y1 - y0} fill={st.fill} stroke="#6b7080" strokeWidth={0.1} />
                   {(detail >= 1 || big) && (
                     <text
                       x={(x0 + x1) / 2}
@@ -402,7 +402,7 @@ export const VenueMap = forwardRef<MapHandle, Props>(function VenueMap(
         {routeD && (
           <g pointerEvents="none">
             <path d={routeD} fill="none" stroke="#fffdf8" strokeWidth={Math.max(1.3, 11 / scale)} strokeLinecap="round" strokeLinejoin="round" />
-            <path d={routeD} fill="none" stroke="#d6246e" strokeWidth={Math.max(0.8, 6 / scale)} strokeLinecap="round" strokeLinejoin="round" />
+            <path d={routeD} fill="none" stroke="#b4234b" strokeWidth={Math.max(0.8, 6 / scale)} strokeLinecap="round" strokeLinejoin="round" />
             <path
               d={routeD}
               fill="none"
@@ -417,7 +417,7 @@ export const VenueMap = forwardRef<MapHandle, Props>(function VenueMap(
         )}
         {dest && (
           <g pointerEvents="none" transform={`translate(${dest.x} ${dest.y}) scale(${markerR / 1.2})`}>
-            <path d="M0 0 C-1.6 -2 -2.2 -3 -2.2 -4.1 A2.2 2.2 0 1 1 2.2 -4.1 C2.2 -3 1.6 -2 0 0Z" fill="#d6246e" stroke="#17152b" strokeWidth={0.3} />
+            <path d="M0 0 C-1.6 -2 -2.2 -3 -2.2 -4.1 A2.2 2.2 0 1 1 2.2 -4.1 C2.2 -3 1.6 -2 0 0Z" fill="#b4234b" stroke="#ffffff" strokeWidth={0.3} />
             <circle cx={0} cy={-4.1} r={0.8} fill="#fffdf8" />
           </g>
         )}

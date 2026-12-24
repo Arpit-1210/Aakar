@@ -24,9 +24,9 @@ export default async function ExhibitorsPage({ searchParams }: { searchParams: P
       <div className="eyebrow">{list.length} exhibitors</div>
       <h1 className="display mt-1 text-4xl">Exhibitors A–Z</h1>
       <div className="no-scrollbar mt-5 flex gap-1.5 overflow-x-auto">
-        <a href="/exhibitors" className={`rounded border-[1.5px] border-ink px-2.5 py-1 text-xs font-bold ${!h ? "bg-sign" : "bg-card"}`}>All halls</a>
+        <a href="/exhibitors" className={`rounded border border-line px-2.5 py-1 text-xs font-bold ${!h ? "bg-sign" : "bg-card"}`}>All halls</a>
         {[9, 10, 11, 12, 14, 15, 16, 17].map((x) => (
-          <a key={x} href={`/exhibitors?hall=${x}`} className={`rounded border-[1.5px] border-ink px-2.5 py-1 text-xs font-bold ${h === x ? "bg-sign" : "bg-card"}`}>
+          <a key={x} href={`/exhibitors?hall=${x}`} className={`rounded border border-line px-2.5 py-1 text-xs font-bold ${h === x ? "bg-sign" : "bg-card"}`}>
             Hall {x}
           </a>
         ))}

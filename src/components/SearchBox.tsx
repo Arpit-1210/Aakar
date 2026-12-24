@@ -40,7 +40,7 @@ export function SearchBox({ data, big = false, initial = "", autoFocus = false }
           }}
           onFocus={() => setOpen(true)}
           onBlur={() => setTimeout(() => setOpen(false), 150)}
-          placeholder="Search company, product, sector or stall number"
+          placeholder="Search exhibitors, products or stall no."
           className={`w-full bg-transparent outline-none placeholder:text-mute ${big ? "h-12 text-lg" : "h-11"}`}
           aria-label="Search the expo"
         />

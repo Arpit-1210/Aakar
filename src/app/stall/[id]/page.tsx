@@ -47,7 +47,7 @@ export default async function StallPage({ params }: { params: Promise<{ id: stri
       <div className="mt-4 grid gap-6 md:grid-cols-[1fr_320px]">
         <div>
           <div className="flex items-center gap-4">
-            <div className="grid h-20 w-20 shrink-0 place-items-center rounded border-[1.5px] border-ink shadow-[4px_4px_0_#17152b]" style={{ background: color }}>
+            <div className="grid h-20 w-20 shrink-0 place-items-center rounded border border-line shadow-sm" style={{ background: color }}>
               <span className="stallno text-lg">{s.numbers[0]}</span>
             </div>
             <div>
@@ -117,7 +117,7 @@ export default async function StallPage({ params }: { params: Promise<{ id: stri
                 </g>
               ))}
             </svg>
-            <div className="border-t-[1.5px] border-ink px-3 py-2 text-xs font-semibold">Stalls around {s.numbers[0]}</div>
+            <div className="border-t border-line px-3 py-2 text-xs font-semibold">Stalls around {s.numbers[0]}</div>
           </div>
           {neighbours.length > 0 && (
             <div className="sign p-3">

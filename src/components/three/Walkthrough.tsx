@@ -2,12 +2,12 @@
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Canvas, useFrame, useThree, type ThreeEvent } from "@react-three/fiber";
-import { MapControls, Grid, Text, Billboard, Line } from "@react-three/drei";
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { MapControls, Line } from "@react-three/drei";
 import * as THREE from "three";
 import { ArrowLeft, Box, Footprints, Info, Map as MapIcon, Navigation, Pause, Play, Plane, Search, X } from "lucide-react";
 import type { ExpoData, Place, Point } from "@/lib/types";
-import { indexData, AVAILABLE_COLOR, type ExpoIndex } from "@/lib/expo";
+import { indexData } from "@/lib/expo";
 import { buildSearchDocs, makeSearcher, type SearchDoc } from "@/lib/search";
 import { resolvePlace } from "@/lib/places";
 import { routeBetween, getGrid } from "@/lib/nav/useRouter";
@@ -16,243 +16,26 @@ import { fmtDist, walkMinutes } from "@/lib/nav/directions";
 import { getHere, paramToPlace, placeToParam } from "@/lib/here";
 import { track } from "@/lib/analytics";
 import { venue } from "@/lib/venue";
+import { ExpoScene, W } from "./ExpoScene";
 
-// plan (x, y) metres -> world (x, 0, z), centred so numbers stay small
-const [BX0, BY0, BX1, BY1] = venue.bounds;
-const CX = (BX0 + BX1) / 2;
-const CZ = (BY0 + BY1) / 2;
-const W = (x: number, y: number, h = 0) => new THREE.Vector3(x - CX, h, y - CZ);
 const BOOTH_H = 2.6;
 const EYE = 1.6;
-const FONT = "/fonts/label.woff";
 
 type Mode = "fly" | "walk";
 
-// ---------------------------------------------------------------- scene parts
-function Floors() {
-  return (
-    <group>
-      {Object.entries(venue.regions).map(([k, [x0, y0, x1, y1]]) => {
-        const c = W((x0 + x1) / 2, (y0 + y1) / 2);
-        return (
-          <mesh key={k} position={[c.x, 0, c.z]} rotation-x={-Math.PI / 2} receiveShadow>
-            <planeGeometry args={[x1 - x0, y1 - y0]} />
-            <meshStandardMaterial color={k === "reg" ? "#cfe9d6" : "#f6f2e9"} roughness={0.95} />
-          </mesh>
-        );
-      })}
-      <mesh position={[W(65, 89).x, 0.01, W(65, 89).z]} rotation-x={-Math.PI / 2}>
-        <planeGeometry args={[51, 35.1]} />
-        <meshStandardMaterial color="#d6ecfa" />
-      </mesh>
-      <Grid
-        position={[0, 0.02, 0]}
-        args={[BX1 - BX0, BY1 - BY0]}
-        cellSize={1}
-        cellThickness={0.5}
-        cellColor="#cfc7b6"
-        sectionSize={10}
-        sectionThickness={1}
-        sectionColor="#b8ae99"
-        fadeDistance={160}
-        fadeStrength={1.2}
-        infiniteGrid={false}
-      />
-    </group>
-  );
-}
-
-function Walls() {
-  const ref = useRef<THREE.InstancedMesh>(null);
-  const walls = venue.walls;
-  useEffect(() => {
-    const m = ref.current;
-    if (!m) return;
-    const o = new THREE.Object3D();
-    walls.forEach(([ax, ay, bx, by], i) => {
-      const L = Math.hypot(bx - ax, by - ay);
-      const c = W((ax + bx) / 2, (ay + by) / 2, 2.5);
-      o.position.copy(c);
-      o.rotation.set(0, -Math.atan2(by - ay, bx - ax), 0);
-      o.scale.set(L + 0.15, 5, 0.25);
-      o.updateMatrix();
-      m.setMatrixAt(i, o.matrix);
-    });
-    m.instanceMatrix.needsUpdate = true;
-    m.computeBoundingSphere();
-  }, [walls]);
-  return (
-    <instancedMesh ref={ref} args={[undefined, undefined, walls.length]} castShadow>
-      <boxGeometry />
-      <meshStandardMaterial color="#4a4763" transparent opacity={0.55} />
-    </instancedMesh>
-  );
-}
-
-function Amenities() {
-  const COL: Record<string, string> = { washroom: "#5ec4cf", food: "#f6a04d", storage: "#d9ecf5", office: "#5ec4cf", service: "#bdbdbd" };
-  return (
-    <group>
-      {venue.amenities
-        .filter((a) => COL[a.kind])
-        .map((a) => {
-          const [x0, y0, x1, y1] = a.box;
-          const h = a.kind === "food" && x1 - x0 > 10 ? 4 : 3;
-          const c = W((x0 + x1) / 2, (y0 + y1) / 2, h / 2);
-          return (
-            <group key={a.id}>
-              <mesh position={c} castShadow>
-                <boxGeometry args={[x1 - x0, h, y1 - y0]} />
-                <meshStandardMaterial color={COL[a.kind]} />
-              </mesh>
-              <Billboard position={[c.x, h + 1.2, c.z]}>
-                <Text font={FONT} fontSize={x1 - x0 > 10 ? 1.6 : 0.9} color="#17152b" outlineWidth={0.06} outlineColor="#fffdf8" anchorX="center">
-                  {a.kind === "washroom" ? "WC" : a.name}
-                </Text>
-              </Billboard>
-            </group>
-          );
-        })}
-      {venue.gates.map((g) => (
-        <mesh key={g.id} position={W(g.x, g.y, 1.6)}>
-          <boxGeometry args={[3.2, 3.2, 0.4]} />
-          <meshStandardMaterial color={g.kind === "entry" ? "#16a34a" : "#d6246e"} emissive={g.kind === "entry" ? "#0a5c27" : "#6b0f35"} emissiveIntensity={0.4} />
-        </mesh>
-      ))}
-    </group>
-  );
-}
-
-function HallLabels() {
-  return (
-    <group>
-      {venue.halls.map((h) => (
-        <Billboard key={h.id} position={W((h.box[0] + h.box[2]) / 2, (h.box[1] + h.box[3]) / 2, 14)}>
-          <Text font={FONT} fontSize={6} color="#17152b" fillOpacity={0.55} anchorX="center" anchorY="middle">
-            {h.name.toUpperCase()}
-          </Text>
-        </Billboard>
-      ))}
-      <Billboard position={W(173.9, 186, 6)}>
-        <Text font={FONT} fontSize={3} color="#1e6b3a" anchorX="center">REGISTRATION</Text>
-      </Billboard>
-    </group>
-  );
-}
-
-function Stalls({
-  data,
-  ix,
-  selectedId,
-  onPick,
-}: {
-  data: ExpoData;
-  ix: ExpoIndex;
-  selectedId: string | null;
-  onPick: (id: string) => void;
-}) {
-  const ref = useRef<THREE.InstancedMesh>(null);
-  const stalls = data.stalls;
-  useEffect(() => {
-    const m = ref.current;
-    if (!m) return;
-    const o = new THREE.Object3D();
-    const col = new THREE.Color();
-    stalls.forEach((s, i) => {
-      const sel = s.id === selectedId;
-      const h = sel ? BOOTH_H + 0.6 : s.status === "available" ? 0.25 : BOOTH_H;
-      o.position.copy(W(s.x + s.w / 2, s.y + s.h / 2, h / 2));
-      o.scale.set(Math.max(0.2, s.w - 0.12), h, Math.max(0.2, s.h - 0.12));
-      o.updateMatrix();
-      m.setMatrixAt(i, o.matrix);
-      const base = sel ? "#17152b" : s.status === "available" ? AVAILABLE_COLOR : ix.sectorOf(s)?.color ?? "#94a3b8";
-      col.set(base);
-      if (!sel && s.status !== "available") col.lerp(new THREE.Color("#ffffff"), 0.35);
-      m.setColorAt(i, col);
-    });
-    m.instanceMatrix.needsUpdate = true;
-    if (m.instanceColor) m.instanceColor.needsUpdate = true;
-    m.computeBoundingSphere();
-  }, [stalls, selectedId, ix]);
-
-  const click = (e: ThreeEvent<MouseEvent>) => {
-    e.stopPropagation();
-    if (e.delta > 6) return; // was a drag
-    if (e.instanceId !== undefined) onPick(stalls[e.instanceId].id);
-  };
-
-  return (
-    <instancedMesh ref={ref} args={[undefined, undefined, stalls.length]} castShadow receiveShadow onClick={click}>
-      <boxGeometry />
-      <meshStandardMaterial roughness={0.75} />
-    </instancedMesh>
-  );
-}
-
-/** Fascia labels only for the stalls nearest the camera, so the scene stays light on phones. */
-function NearLabels({ data, ix, focus, selectedId }: { data: ExpoData; ix: ExpoIndex; focus: React.MutableRefObject<THREE.Vector3>; selectedId: string | null }) {
-  const [ids, setIds] = useState<string[]>([]);
-  const t = useRef(0);
-  useFrame((_, dt) => {
-    t.current += dt;
-    if (t.current < 0.35) return;
-    t.current = 0;
-    const f = focus.current;
-    const near = data.stalls
-      .map((s) => ({ id: s.id, d: Math.hypot(s.x + s.w / 2 - CX - f.x, s.y + s.h / 2 - CZ - f.z) }))
-      .filter((x) => x.d < 45)
-      .sort((a, b) => a.d - b.d)
-      .slice(0, 36)
-      .map((x) => x.id);
-    setIds((prev) => (prev.join() === near.join() ? prev : near));
-  });
-  return (
-    <group>
-      {ids.map((id) => {
-        const s = ix.stallById.get(id)!;
-        const ex = ix.exOf(s);
-        const h = id === selectedId ? BOOTH_H + 0.6 : s.status === "available" ? 0.25 : BOOTH_H;
-        const p = W(s.x + s.w / 2, s.y + s.h / 2, h + 0.5);
-        return (
-          <Billboard key={id} position={p}>
-            <Text font={FONT} fontSize={0.95} color="#17152b" outlineWidth={0.07} outlineColor="#fffdf8" anchorX="center" anchorY="bottom">
-              {s.numbers[0]}
-            </Text>
-            {ex && (
-              <Text
-                font={FONT}
-                fontSize={0.6}
-                maxWidth={Math.max(3.5, s.w * 1.1)}
-                textAlign="center"
-                color="#3b3854"
-                outlineWidth={0.04}
-                outlineColor="#fffdf8"
-                anchorX="center"
-                anchorY="top"
-                position={[0, -0.05, 0]}
-              >
-                {ex.name}
-              </Text>
-            )}
-          </Billboard>
-        );
-      })}
-    </group>
-  );
-}
-
+// ---------------------------------------------------------------- markers
 function RouteLine({ pts }: { pts: Point[] }) {
   const v = useMemo(() => pts.map((p) => W(p.x, p.y, 0.12)), [pts]);
   if (v.length < 2) return null;
   return (
     <group>
       <Line points={v} color="#fffdf8" lineWidth={9} />
-      <Line points={v.map((p) => p.clone().setY(0.14))} color="#d6246e" lineWidth={5} />
+      <Line points={v.map((p) => p.clone().setY(0.14))} color="#b4234b" lineWidth={5} />
     </group>
   );
 }
 
-function Pin({ p, color = "#d6246e" }: { p: Point; color?: string }) {
+function Pin({ p, color = "#b4234b" }: { p: Point; color?: string }) {
   const ref = useRef<THREE.Group>(null);
   useFrame(({ clock }) => {
     if (ref.current) ref.current.position.y = BOOTH_H + 4.2 + Math.sin(clock.elapsedTime * 2.4) * 0.35;
@@ -464,7 +247,7 @@ function Joystick({ input }: { input: React.MutableRefObject<WalkInput> }) {
   return (
     <div
       ref={base}
-      className="relative h-28 w-28 touch-none rounded-full border-[1.5px] border-ink bg-card/80 backdrop-blur"
+      className="relative h-28 w-28 touch-none rounded-full border border-line bg-card/80 backdrop-blur"
       onPointerDown={(e) => {
         e.stopPropagation();
         (e.target as Element).setPointerCapture(e.pointerId);
@@ -476,7 +259,7 @@ function Joystick({ input }: { input: React.MutableRefObject<WalkInput> }) {
       aria-label="Move joystick"
     >
       <div
-        className="absolute left-1/2 top-1/2 h-12 w-12 rounded-full border-[1.5px] border-ink bg-sign shadow"
+        className="absolute left-1/2 top-1/2 h-12 w-12 rounded-full border border-line bg-sign shadow"
         style={{ transform: `translate(calc(-50% + ${knob.x}px), calc(-50% + ${knob.y}px))` }}
       />
     </div>
@@ -548,10 +331,15 @@ export function Walkthrough({ data }: { data: ExpoData }) {
     return { p: q2, heading: -Math.PI / 2 };
   }, [route, fromR]);
 
+  // ?look=x,y points the camera at a spot of the plan without selecting anything
+  const look = useMemo(() => {
+    const v = params.get("look")?.split(",").map(Number);
+    return v && v.length === 2 && v.every(Number.isFinite) ? { x: v[0], y: v[1] } : null;
+  }, [params]);
   const flyTarget = useMemo(() => {
-    const p = toR?.point ?? fromR?.point ?? { x: venue.start.x, y: venue.start.y };
+    const p = toR?.point ?? look ?? fromR?.point ?? { x: venue.start.x, y: venue.start.y };
     return W(p.x, p.y);
-  }, [toR, fromR]);
+  }, [toR, fromR, look]);
 
   const selStall = selected ? ix.stallById.get(selected) ?? null : null;
   const selEx = selStall ? ix.exOf(selStall) : null;
@@ -594,23 +382,30 @@ export function Walkthrough({ data }: { data: ExpoData }) {
         gl={{ antialias: true, powerPreference: "high-performance" }}
         onPointerMissed={() => setSelected((s) => (mode === "fly" ? null : s))}
       >
-        <color attach="background" args={["#e9e3d6"]} />
-        <fog attach="fog" args={["#e9e3d6", 90, 340]} />
-        <hemisphereLight args={["#fffdf8", "#b9ad94", 1.1]} />
-        <directionalLight position={[60, 120, 40]} intensity={1.6} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-140} shadow-camera-right={140} shadow-camera-top={160} shadow-camera-bottom={-160} />
+        <color attach="background" args={[mode === "walk" ? "#e4e6e8" : "#dcdfe2"]} />
+        <fog attach="fog" args={[mode === "walk" ? "#e4e6e8" : "#dcdfe2", mode === "walk" ? 40 : 160, mode === "walk" ? 140 : 420]} />
+        <hemisphereLight args={["#ffffff", "#8c867b", 0.55]} />
+        <ambientLight intensity={0.45} />
+        <directionalLight
+          position={[50, 140, 70]}
+          intensity={1.5}
+          castShadow
+          shadow-mapSize={[4096, 4096]}
+          shadow-bias={-0.0004}
+          shadow-camera-left={-130}
+          shadow-camera-right={130}
+          shadow-camera-top={150}
+          shadow-camera-bottom={-150}
+          shadow-camera-far={400}
+        />
         <Suspense fallback={null}>
-          <Floors />
-          <Walls />
-          <Amenities />
-          <Stalls data={data} ix={ix} selectedId={selected} onPick={pick} />
-          <HallLabels />
-          <NearLabels data={data} ix={ix} focus={focus} selectedId={selected} />
+          <ExpoScene data={data} ix={ix} selectedId={selected} onPick={pick} walk={mode === "walk"} focus={focus} />
           {route && <RouteLine pts={route.points} />}
           {toR && <Pin p={route ? route.points[route.points.length - 1] : toR.point} />}
-          {fromR && mode === "fly" && <HereMarker p={fromR.point} />}
+          {fromR && mode === "fly" && !look && <HereMarker p={fromR.point} />}
         </Suspense>
         {mode === "fly" ? (
-          <FlyRig target={flyTarget} focus={focus} overview={!toR} />
+          <FlyRig target={flyTarget} focus={focus} overview={!toR && !look} />
         ) : (
           <WalkRig
             start={startPose}
@@ -663,7 +458,7 @@ export function Walkthrough({ data }: { data: ExpoData }) {
       </div>
 
       {help && (
-        <div className="absolute left-3 top-16 max-w-[260px] rounded border-[1.5px] border-ink bg-card/95 p-3 text-xs">
+        <div className="absolute left-3 top-16 max-w-[260px] rounded border border-line bg-card/95 p-3 text-xs">
           <div className="flex items-start justify-between gap-2">
             <b>{mode === "fly" ? "Fly mode" : "Walk mode"}</b>
             <button onClick={() => setHelp(false)} aria-label="Hide tips"><X className="h-3.5 w-3.5" /></button>
@@ -709,7 +504,7 @@ export function Walkthrough({ data }: { data: ExpoData }) {
               >
                 {auto ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />} {auto ? "Pause" : progress > 0 && progress < total ? "Resume walk" : "Play walk"}
               </button>
-              <div className="flex overflow-hidden rounded border-[1.5px] border-ink text-xs font-bold">
+              <div className="flex overflow-hidden rounded border border-line text-xs font-bold">
                 {[1, 2, 4].map((s) => (
                   <button key={s} onClick={() => setSpeed(s)} className={`px-2.5 py-2 ${speed === s ? "bg-sign" : "bg-card"}`}>{s}×</button>
                 ))}

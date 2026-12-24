@@ -33,7 +33,7 @@ export default async function AdminExhibitors({ searchParams }: { searchParams: 
       </form>
       <div className="sign mt-4 overflow-x-auto">
         <table className="w-full text-left text-sm">
-          <thead className="border-b-[1.5px] border-ink bg-paper-2">
+          <thead className="border-b border-line bg-paper-2">
             <tr>
               <th className="px-3 py-2">Name</th>
               <th className="px-3 py-2">Stalls</th>

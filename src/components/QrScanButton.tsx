@@ -83,7 +83,7 @@ export function QrScanButton({ onResult, wide = false }: { onResult: (p: Place) 
       {open && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-ink/80 p-4" role="dialog" aria-modal="true">
           <div className="sign w-full max-w-sm overflow-hidden">
-            <div className="flex items-center justify-between border-b-[1.5px] border-ink px-4 py-3">
+            <div className="flex items-center justify-between border-b border-line px-4 py-3">
               <span className="display-narrow text-lg">Scan the stall / pillar QR</span>
               <button onClick={() => setOpen(false)} aria-label="Close"><X className="h-5 w-5" /></button>
             </div>

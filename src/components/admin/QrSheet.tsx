@@ -67,7 +67,7 @@ export function QrSheet({ items, siteUrl }: { items: Item[]; siteUrl: string }) 
       </div>
       <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 print:grid-cols-3 print:gap-2">
         {shown.map((i) => (
-          <div key={i.id} className="break-inside-avoid rounded border-[1.5px] border-ink bg-white p-3 text-center">
+          <div key={i.id} className="break-inside-avoid rounded border border-line bg-white p-3 text-center">
             <div className="eyebrow !text-ink">You are here · AAKAR 2027</div>
             {codes[i.id] ? <img src={codes[i.id]} alt={`QR for ${i.title}`} className="mx-auto my-2 aspect-square w-full max-w-[160px]" /> : <div className="mx-auto my-2 aspect-square w-full max-w-[160px] bg-paper-2" />}
             <div className="display text-xl">{i.title}</div>

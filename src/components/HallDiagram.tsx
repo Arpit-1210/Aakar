@@ -12,8 +12,8 @@ export function HallDiagram({ counts }: { counts: Record<number, { total: number
         return (
           <Link key={h.id} href={`/map?hall=${h.id}`}>
             <g className="group cursor-pointer">
-              <rect x={a + 0.8} y={b + 0.8} width={c - a - 1.6} height={d - b - 1.6} rx={1.5} className="fill-card stroke-ink transition-colors group-hover:fill-sign" strokeWidth={0.9} />
-              <text x={(a + c) / 2} y={(b + d) / 2 - 2} textAnchor="middle" className="display" fontSize={9}>
+              <rect x={a + 0.8} y={b + 0.8} width={c - a - 1.6} height={d - b - 1.6} rx={1.5} className="fill-card stroke-[#cfcdc6] transition-colors group-hover:fill-sign group-hover:stroke-accent" strokeWidth={0.7} />
+              <text x={(a + c) / 2} y={(b + d) / 2 - 2} textAnchor="middle" fontWeight={800} fill="#14182b" fontSize={9}>
                 {h.id}
               </text>
               {n && (
@@ -25,7 +25,7 @@ export function HallDiagram({ counts }: { counts: Record<number, { total: number
           </Link>
         );
       })}
-      <rect x={146.9} y={167.6} width={53.9} height={37.4} rx={1.5} fill="#dff1e4" stroke="#17152b" strokeWidth={0.9} strokeDasharray="2 1.5" />
+      <rect x={146.9} y={167.6} width={53.9} height={37.4} rx={1.5} fill="#dff1e4" stroke="#9cb8a5" strokeWidth={0.7} strokeDasharray="2 1.5" />
       <text x={173.9} y={188} textAnchor="middle" fontSize={4.6} fontWeight={800} fill="#1e6b3a">REGISTRATION</text>
     </svg>
   );
